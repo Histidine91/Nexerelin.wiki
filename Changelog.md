@@ -23,10 +23,13 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Lower frequency of faction bounties for hostile-to-all factions (e.g. Templars)
     * Add Templar Apostate custom start
 * NPC agents can instigate rebellions
+* Player alliance joining/invitations obeys same relationship rules as for NPCs
 * Don't issue conquest missions targeting commission faction
 * Market value for market transfer includes installed AI cores and special items
+* Governed colonies count towards faction size for bonus admins
+* Can buy governorship of size 3 player-founded colonies for 1 credit
 * New game: Turn off transponder when spawning player in hyperspace, in case anyone is hostile
-* Refactor handling of unloaded NPC mining cargo
+* Approlight is perma-friendly with Borken
 * Bugfixes
     * Invasions and raids should give more accurate fleet count
     * Fix an issue with immediately reverting to hostile state when player agent makes peace with a faction
@@ -35,6 +38,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Fix NPC markets building Star Fortresses on size up at smaller market sizes than intended
     * Prevent bug where market gets stuck in "suspend autonomy" state forever
     * Fix Prism High-End Seller being capped at 40 ships available
+	* Don't show option to "reroll random start ships" in most custom starts (causes NPE) or super ship starts (does nothing)
     * Fix ApproLight Chaos Rift's name in random sector
 * Text
     * Alliances created between vanilla factions can have pre-defined names for specific faction pairings
