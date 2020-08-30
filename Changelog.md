@@ -9,16 +9,37 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 * Fix raids failing immediately on arrival for unclear reasons
     * This happened when all targets were too strongly defended for raiders
     * Now the raid will either take its chances with the weakest target, or retreat and say so clearly
-* Don't issue conquest missions targeting commission faction
-* Lower frequency of faction bounties for hostile-to-all factions (e.g. Templars)
+* Random sector improvements
+    * Rebalance and refactor random sector economy generation
+        * Not so many heavy industries or fuel productions, particularly in large sectors
+        * Less likely to build some industries if they're already common in sector
+    * Random sector core world generator can create more/less systems than current
+        * This should allow it to avoid inhabited worlds spilling over into other constellations
+    * Fix indies not always having heavy industry; add corrupted nanoforge
+    * Tiandong's Shanghai can no longer be disabled
+* Templar improvements
+    * Invasion rate mult 0.3 -> 0.7, hate Luddics more in random sector; add super start ship options
+    * Toggling of Templars' Antioch system in random sector now done in new game dialog instead of config file
+    * Lower frequency of faction bounties for hostile-to-all factions (e.g. Templars)
+    * Add Templar Apostate custom start
 * NPC agents can instigate rebellions
-* Invasions and raids should give more accurate fleet count
-* Fix an issue with immediately reverting to hostile state when player agent makes peace with a faction
-    * This occured because the player's commissioning faction didn't get the relationship update in time and made the player hostile to their still-enemy
-    * This requires a new game, or taking a new commission
-* Toggling of Templars' Antioch system in random sector now done in new game dialog instead of config file
-* Tiandong's Shanghai can no longer be disabled in random sector
-* Add some Ace Combat countries to procgen planet names
+* Don't issue conquest missions targeting commission faction
+* Market value for market transfer includes installed AI cores and special items
+* New game: Turn off transponder when spawning player in hyperspace, in case anyone is hostile
+* Refactor handling of unloaded NPC mining cargo
+* Bugfixes
+    * Invasions and raids should give more accurate fleet count
+    * Fix an issue with immediately reverting to hostile state when player agent makes peace with a faction
+        * This occured because the player's commissioning faction didn't get the relationship update in time and made the player hostile to their still-enemy
+        * This requires a new game, or taking a new commission
+    * Fix NPC markets building Star Fortresses on size up at smaller market sizes than intended
+    * Prevent bug where market gets stuck in "suspend autonomy" state forever
+    * Fix Prism High-End Seller being capped at 40 ships available
+    * Fix ApproLight Chaos Rift's name in random sector
+* Text
+    * Alliances created between vanilla factions can have pre-defined names for specific faction pairings
+    * Update captured planet descs
+    * Add some Ace Combat countries to procgen planet names
 
 ## v0.9.6g (2020-08-09) ##
 * Don't send procurement missions to Templar markets
