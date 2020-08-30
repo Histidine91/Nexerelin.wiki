@@ -1,4 +1,4 @@
-_For changelogs before version 0.8, see [Pre-0.8 Changelog](https://bitbucket.org/Histidine/exerelin/wiki/Pre-0.8%20Changelog)_
+_For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
 ## v0.9.7 (unreleased) ##
 * Special forces tweaks/fixes
