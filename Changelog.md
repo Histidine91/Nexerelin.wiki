@@ -55,6 +55,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Update captured planet descs
     * Add some Ace Combat countries to procgen planet names
     * Fix target faction name in base strike intel
+    * Fix some typos in "bring refugees aboard" decivilized event
 
 ## v0.9.6f (2020-07-31) ##
 * Fix NPC colony expeditions being completely broken
