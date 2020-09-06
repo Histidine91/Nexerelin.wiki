@@ -1,6 +1,6 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
-## v0.9.7 (2020-09-06) ##
+## v0.9.7 "War and Peace Redux" (2020-09-06) ##
 * Special forces tweaks/fixes
     * 33% point generation rate
     * Lower max point stockpile
