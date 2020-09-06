@@ -1,6 +1,6 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
-## v0.9.7 (unreleased) ##
+## v0.9.7 (2020-09-06) ##
 * Special forces tweaks/fixes
     * 33% point generation rate
     * Lower max point stockpile
@@ -15,47 +15,46 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
         * Less likely to build some industries if they're already common in sector
     * Random sector core world generator can create more/less systems than current
         * This should allow it to avoid inhabited worlds spilling over into other constellations
+    * Shift random sector core worlds to the west, like non-random sector
     * Fix indies not always having heavy industry; add corrupted nanoforge
+    * Add STDF Requisitions submarket to Spindle homeworld in random sector
     * Tiandong's Shanghai can no longer be disabled
+    * Fix ApproLight Chaos Rift's name and faction in random sector
 * Templar improvements
     * Invasion rate mult 0.3 -> 0.7, hate Luddics more in random sector; add super start ship options
     * Toggling of Templars' Antioch system in random sector now done in new game dialog instead of config file
     * Lower frequency of faction bounties for hostile-to-all factions (e.g. Templars)
     * Add Templar Apostate custom start
+* Add independent "vulture scavengers" which sometimes compete with player for battle salvage
+* Mining is now instant with cooldown rather than taking time
 * NPC agents can instigate rebellions
+* Destabilize Market and Infiltrate Luddic Cell agent actions give more XP
 * Player alliance joining/invitations obeys same relationship rules as for NPCs
 * Don't issue conquest missions targeting commission faction
 * Market value for market transfer includes installed AI cores and special items
 * Governed colonies count towards faction size for bonus admins
 * Can buy governorship of size 3 player-founded colonies for 1 credit
 * New game: Turn off transponder when spawning player in hyperspace, in case anyone is hostile
-* Approlight is perma-friendly with Borken
+* Disable prisoner repatriation when already at max relations
 * Bugfixes
+    * Fix Version Checker error (migrated version file to GitHub)
     * Invasions and raids should give more accurate fleet count
-    * Fix an issue with immediately reverting to hostile state when player agent makes peace with a faction
-        * This occured because the player's commissioning faction didn't get the relationship update in time and made the player hostile to their still-enemy
-        * This requires a new game, or taking a new commission
+    * Fix some cases of relationship changes not working while commissioned
+        * This is most obvious when using an agent to end hostilities with player faction
+        * Fix will not fully apply to existing commissions in save
+    * Fix a case where player becoming non-hostile to a faction would be reverted by still-hostile commissioning faction
     * Fix NPC markets building Star Fortresses on size up at smaller market sizes than intended
     * Prevent bug where market gets stuck in "suspend autonomy" state forever
     * Fix Prism High-End Seller being capped at 40 ships available
-	* Don't show option to "reroll random start ships" in most custom starts (causes NPE) or super ship starts (does nothing)
-    * Fix ApproLight Chaos Rift's name in random sector
+    * Fix Derelict Empire not being hostile to independents, or factions not present at game start
+    * Don't show option to "reroll random start ships" in most custom starts (causes NPE) or super ship starts (does nothing)
+    * Remove Approlight config (moved to own mod)
+    * Disable some devmode-related stuff when playtestingMode is enabled in settings.json
 * Text
     * Alliances created between vanilla factions can have pre-defined names for specific faction pairings
     * Update captured planet descs
     * Add some Ace Combat countries to procgen planet names
-
-## v0.9.6g (2020-08-09) ##
-* Don't send procurement missions to Templar markets
-* Add Templar diplomacy traits
-* Don't allow agent raise/lower relations actions where third faction is agent-immune
-    * Also fix a GUI issue when raising third-party relations
-* Fix ceasefire offer accept looping forever when auto-accepted due to relations
-* Fix diplomacy dispositions using wrong faction's traits
-* Null pointer safety for outpost creation if orbit cannot be found
-* Fix starting blueprints for Junk Pirates, ASP Syndicate
-* Fix handling of donated admin to a no-planet station; don't add secretaries to player stations when not needed
-* Fix a couple of typos in decivilized interaction event
+    * Fix target faction name in base strike intel
 
 ## v0.9.6f (2020-07-31) ##
 * Fix NPC colony expeditions being completely broken
