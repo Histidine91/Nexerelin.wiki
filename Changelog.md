@@ -19,7 +19,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Fix indies not always having heavy industry; add corrupted nanoforge
     * Add STDF Requisitions submarket to Spindle homeworld in random sector
     * Tiandong's Shanghai can no longer be disabled
-    * Fix ApproLight Chaos Rift's name and faction in random sector
+    * Fix ApproLight Chaos Rift's name
 * Templar improvements
     * Invasion rate mult 0.3 -> 0.7, hate Luddics more in random sector; add super start ship options
     * Toggling of Templars' Antioch system in random sector now done in new game dialog instead of config file
