@@ -3,13 +3,14 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 ## v0.9.7b (unreleased)
 * Vulture fleet fixes/improvements
     * Avoid targeting loot with an enemy fleet nearby, unless our fleet is strong enough to pick a fight
-	* Try to avoid being distracted by nearby enemies
+    * Try to avoid being distracted by nearby enemies
     * If no raids are incoming and there's nothing to salvage, go home instead of hanging around
-    * Reduce spawn rate multiplier 8 -> 5, add another multiplier to config
+    * Reduce spawn rate multiplier 8 -> 5, add another multiplier value to settings.json
     * Fix lying FP amount in debug log message
     * Remove debug message in message field
 * Economy mult for invasion/raid size limit 15 -> 6
     * This means second-tier factions like Luddic Church and Tri-Tachyon cannot reach the invasion size hard limit (2,000 FP) with their initial faction sizes
+* Agent ship procurement: Add exerelin_config setting to only steal ships available for sale (in open/military/black market)
 * Greatly reduced agent XP from legal ship procurements
 * Fix issues with rebellion suppression fleets
     * No longer require a complete kill to be counted as stopped
