@@ -10,8 +10,13 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Remove debug message in message field
 * Economy mult for invasion/raid size limit 15 -> 6
     * This means second-tier factions like Luddic Church and Tri-Tachyon cannot reach the invasion size hard limit (2,000 FP) with their initial faction sizes
-* Agent ship procurement: Add exerelin_config setting to only steal ships available for sale (in open/military/black market)
-* Greatly reduced agent XP from legal ship procurements
+* Agent fixes/improvements:
+    * Rebellions can't be instigated on non-invadable markets
+    * Ship procurement: Add exerelin_config setting to only steal ships available for sale (in open/military/black market)
+    * Greatly reduced agent XP from legal ship procurements
+    * Fix Sabotage Industry's actual duration not taking into account agent level
+* Add Devious faction trait: more frequent agent actions, with higher success rate and effect
+* Diplomacy profiles: Don't show morality, just show the one thing it affects (stabilization package item)
 * Fix issues with rebellion suppression fleets
     * No longer require a complete kill to be counted as stopped
     * No longer grants a 20% strength boost to government just from being spawned (instead gives 10% bonus on arrival, before applying the existing effect from cargo)
