@@ -10,11 +10,18 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Remove debug message in message field
 * Economy mult for invasion/raid size limit 15 -> 6
     * This means second-tier factions like Luddic Church and Tri-Tachyon cannot reach the invasion size hard limit (2,000 FP) with their initial faction sizes
+* Rebalance export values for some commodities
+    * Metals 3000 -> 2000
+    * Transplutonics 6000 -> 4000
+    * Recreational drugs 750 -> 900 (vanilla is 1500)
+    * Also mention the mod changing export values in tips
 * Agent fixes/improvements:
     * Rebellions can't be instigated on non-invadable markets
     * Ship procurement: Add exerelin_config setting to only steal ships available for sale (in open/military/black market)
     * Greatly reduced agent XP from legal ship procurements
     * Fix Sabotage Industry's actual duration not taking into account agent level
+* Don't launch punitive expeditions or Hegemony inspections against player-governed colonies (held by commissioning faction)
+    * Can now launch against autonomous colonies instead
 * Add Devious faction trait: more frequent agent actions, with higher success rate and effect
 * Diplomacy profiles: Don't show morality, just show the one thing it affects (stabilization package item)
 * Fix issues with rebellion suppression fleets
