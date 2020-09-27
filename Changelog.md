@@ -1,6 +1,6 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
-## v0.9.7b (unreleased)
+## v0.9.7b (2020-09-27)
 * Vulture fleet fixes/improvements
     * Avoid targeting loot with an enemy fleet nearby, unless our fleet is strong enough to pick a fight
     * Try to avoid being distracted by nearby enemies
