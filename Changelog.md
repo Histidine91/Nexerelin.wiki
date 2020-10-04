@@ -1,5 +1,16 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
+## v0.9.7c (unreleased)
+* Update Industrial Evolution support
+* Comm relay also grants stability bonus to factions which are friendly/cooperative with owner
+* Add Naraka captured planet descs by Mace
+* Bugfixes
+    * Remove some obsolete code that made delivery missions to Templar markets uncompletable
+    * Don't set a faction's relations with itself if the faction config attempts it
+    * Don't allow player faction to auto-generate invasions vs. Templars if followersInvasions is off
+	* Fix crash when two raids arrive at the exact same time
+	* Fix a bug with commissioned relations syncing
+
 ## v0.9.7b (2020-09-27)
 * Vulture fleet fixes/improvements
     * Avoid targeting loot with an enemy fleet nearby, unless our fleet is strong enough to pick a fight
