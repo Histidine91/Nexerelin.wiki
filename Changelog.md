@@ -1,15 +1,20 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
 ## v0.9.7c (unreleased)
-* Update Industrial Evolution support
+* Blueprint trader supports Roider retrofit templates; number of items available increased to 7-10 (was 6-9)
+* Restore Industrial Evolution support
+* Increase distance from player at which vulture scavengers spawn
+    * Now 100% of player sight distance (was 75%), and has floor of 1000 units
 * Comm relay also grants stability bonus to factions which are friendly/cooperative with owner
-* Add Naraka captured planet descs by Mace
+* Add Naraka and Al Gebbar captured planet descs by Mace
 * Bugfixes
+    * Fix crash with NPC agents attempting to instigating rebellions
+    * Fix crash when viewing rebellion intel after suppression fleet is defeated
     * Remove some obsolete code that made delivery missions to Templar markets uncompletable
     * Don't set a faction's relations with itself if the faction config attempts it
     * Don't allow player faction to auto-generate invasions vs. Templars if followersInvasions is off
-	* Fix crash when two raids arrive at the exact same time
-	* Fix a bug with commissioned relations syncing
+    * Fix crash when two raids arrive at the exact same time
+    * Fix a bug with commissioned relations syncing
 
 ## v0.9.7b (2020-09-27)
 * Vulture fleet fixes/improvements
