@@ -1,7 +1,7 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
 ## v0.9.7c (2020-10-10)
-* Blueprint trader supports Roider retrofit templates; number of items available increased to 7-10 (was 6-9)
+* Blueprint trader supports Roider retrofit templates; number of items available increased to 7-10 (was 6-8)
 * Restore Industrial Evolution support
 * Increase distance from player at which vulture scavengers spawn
     * Now 100% of player sight distance (was 75%), and has floor of 1000 units
