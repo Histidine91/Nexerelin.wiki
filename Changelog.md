@@ -9,7 +9,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 * Make Patrol HQs more common in random sector
 * Add Naraka and Al Gebbar captured planet descs by Mace
 * Bugfixes
-    * Fix crash with NPC agents attempting to instigating rebellions
+    * Fix crash with NPC agents attempting to instigate rebellions
     * Fix crash when viewing rebellion intel after suppression fleet is defeated
     * Remove some obsolete code that made delivery missions to Templar markets uncompletable
     * Don't set a faction's relations with itself if the faction config attempts it
