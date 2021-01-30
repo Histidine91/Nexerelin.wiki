@@ -38,6 +38,8 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 * Add Unofficial New Game Plus rules "Fleet Diversity" and "Erinyes Protocol"
 * Add a new deciv colony encounter event, for colony revival
 * Revenge counter-invasions also cost invasion points, but half as much as the equivalent normal invasion
+* Sat bomb fleets carry some fuel in cargo
+* Reduce organics carried by VIC virus bomb fleets to 1/4 of previous
 * New game: If starting location not specified, pick random own-faction market
 * Enhanced start markets: Add alpha core to Culann's military base
 * Tri-Tachyon has devious trait
@@ -47,6 +49,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Not all actions can be repeated; feature may be buggy
 
 ### Bugfixes ###
+* Fix factions being able to ceasefire with factions that are currently invading them
 * Fix vulture fleets not having a check/roll for whether a ship is recoverable
 * Fix player being able to ally with self after capturing a market
 * Fix VIC virus bomb icon, title handling
