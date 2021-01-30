@@ -27,6 +27,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * For 60 days after player captures a market, can buy governorship (regardless of size) at 50% discount
         * In the future this will be part of the dialog tree immediately after capture
     * NPC invasion point requirement 24000 -> 27000
+    * Autonomous player colonies can (slowly) launch invasions/raids
 * Add configuration system for own faction start in new game
     * On Day 1, pick some blueprints to start with, and add some industries or planetary conditions to your planet
     * Terraforming options may be added in future
