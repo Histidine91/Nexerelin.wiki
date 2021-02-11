@@ -1,5 +1,17 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
+## v0.9.8b ##
+* Add exerelin_config.json option for player to receive various intel types only once in comm relay range, by NikoTheGuyDude
+* Post-invasion rebellions: Double rebel and player government starting strengths; increase non-player government starting strength 50%
+* Disruption missions count as completed if the issuing faction captures the target market
+* New game dialog fixes/improvements:
+    * Faction toggles in random sector have faction colors
+    * In random sector, slider maximums for number of systems/planets/stations can be changed in settings.json
+    * Starting faction picker: Fix options losing tooltips and enabled/disabled states when changing pages
+* Fix a crash with counter-invasion fleet spawning
+* Fix display of min/max relations when giving an agent a raise/lower relations order while commissioned
+* Add a config option for hostile-to-player factions to not issue faction bounties
+
 ## v0.9.8 "Job Specialization" ###
 ### Gameplay ###
 * Agent overhaul
