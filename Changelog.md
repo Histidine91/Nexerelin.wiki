@@ -8,9 +8,14 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
     * Faction toggles in random sector have faction colors
     * In random sector, slider maximums for number of systems/planets/stations can be changed in settings.json
     * Starting faction picker: Fix options losing tooltips and enabled/disabled states when changing pages
+* Stabilization package available at any unrest level >= 1, if current total stability is zero
+    * Previously unrest always needed to equal or exceed the recovered amount
+* Add a settings.json option for hostile-to-player factions to not issue faction bounties
 * Fix a crash with counter-invasion fleet spawning
+* Fix a crash from NPC markets trying to upgrade Boggled AI battlestation
+* Fix a possible crash with rebellions
 * Fix display of min/max relations when giving an agent a raise/lower relations order while commissioned
-* Add a config option for hostile-to-player factions to not issue faction bounties
+* Change logging errors from built-in Version Checker to warnings, for benefit of Chinese community
 
 ## v0.9.8 "Job Specialization" ###
 ### Gameplay ###
