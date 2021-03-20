@@ -9,6 +9,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 	* Random sector: Faction homeworlds will use the tier 4 station if one is defined
 	* Random sector: Try to ensure larger fuel supply
 * Add insurance fraud prevention (can be turned off in settings.json)
+* Readd life insurance for officers
 * Invasions: Try to make fleets guarding captured target not wander about; try to fix "assist ally" behavior
 * Add missile blueprint pack to own faction starting options
 * Factions prioritise colonizing planets in already-held systems less excessively
