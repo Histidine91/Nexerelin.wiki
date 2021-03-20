@@ -1,6 +1,6 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
-## v0.9.9 ##
+## v0.9.9 (unreleased) ##
 ### Gameplay ###
 * Sector generation
 	* Add a new game dialog setting: Generate NPC colonies at start (non-random sector only)
@@ -58,7 +58,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 * Fix display of min/max relations when giving an agent a raise/lower relations order while commissioned
 * Change logging errors from built-in Version Checker to warnings, for benefit of Chinese community
 
-## v0.9.8 "Job Specialization" ###
+## v0.9.8 "Job Specialization" (2021-02-11) ###
 ### Gameplay ###
 * Agent overhaul
     * Add specializations (some actions can only be carried out by some agent types)
