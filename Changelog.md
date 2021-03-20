@@ -3,11 +3,11 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 ## v0.9.9 (unreleased) ##
 ### Gameplay ###
 * Sector generation
-	* Add a new game dialog setting: Generate NPC colonies at start (non-random sector only)
-	* Add Sector expander (settings.json activation only; not recommended)
-	* Vanilla market enhancer: Add sparse ore and sparse rare ore to Derinkuyu Mining Station
-	* Random sector: Faction homeworlds will use the tier 4 station if one is defined
-	* Random sector: Try to ensure larger fuel supply
+    * Add a new game dialog setting: Generate NPC colonies at start (non-random sector only)
+    * Add Sector expander (settings.json activation only; not recommended)
+    * Vanilla market enhancer: Add sparse ore and sparse rare ore to Derinkuyu Mining Station
+    * Random sector: Faction homeworlds will use the tier 4 station if one is defined
+    * Random sector: Try to ensure larger fuel supply
 * Add insurance fraud prevention (can be turned off in settings.json)
 * Readd life insurance for officers
 * Invasions: Try to make fleets guarding captured target not wander about; try to fix "assist ally" behavior
@@ -21,6 +21,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
 ### Modding ###
 * Add a "hierarchial" faction alignment
+* Add a `canInvade` faction tag
 * Migrate some settings to MagicLib's modSettings.json
 * Governorship max size can be modified in settings.json
 * Random faction relations: Don't remove relationship bounds, if one of the factions has disabled relationship randomization in its config
