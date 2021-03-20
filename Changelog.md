@@ -1,5 +1,46 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
+## v0.9.9 ##
+### Gameplay ###
+* Sector generation
+	* Add a new game dialog setting: Generate NPC colonies at start (non-random sector only)
+	* Add Sector expander (settings.json activation only; not recommended)
+	* Vanilla market enhancer: Add sparse ore and sparse rare ore to Derinkuyu Mining Station
+	* Random sector: Faction homeworlds will use the tier 4 station if one is defined
+	* Random sector: Try to ensure larger fuel supply
+* Add insurance fraud prevention (can be turned off in settings.json)
+* Invasions: Try to make fleets guarding captured target not wander about; try to fix "assist ally" behavior
+* Add missile blueprint pack to own faction starting options
+* Factions prioritise colonizing planets in already-held systems less excessively
+* Vulture scavengers only fight player if they think they have an advantage (rather than parity)
+* Completing a procurement mission will not contribute to local supply beyond any existing deficit (removes deliver-then-buyback exploit)
+
+### UI ###
+* When docking at a market, print the original owner to dialog text if it's not the current owner
+
+### Modding ###
+* Add a "hierarchial" faction alignment
+* Migrate some settings to MagicLib's modSettings.json
+* Governorship max size can be modified in settings.json
+* Random faction relations: Don't remove relationship bounds, if one of the factions has disabled relationship randomization in its config
+* Remove unused `corvus_capitals` code/definitions
+
+### Bugfixes ###
+* Faction setup: Fix resource upgrade adding a new lowest-tier condition if the highest-tier condition already exists
+* Fix a crash when mothballing ships with Fleet Diversity UNGP rule on
+* Special task groups: Fix autoresolve strength not being set; fix "show player mercy" check not working
+* Fix random sector mode creating different sector with same seed
+* Fix bug in fuel production priority calculation for market generation/upgrade logic
+* Fix tanker/freighter counts being too low for invasion and other fleet types
+* Fix item contribution for rebellion suppression not recalculating prices
+* Fix punitive expedition fleets having wrong faction after source market capture
+* New game faction setup: Fix resource upgrade adding a new lowest-tier condition if the highest-tier condition already exists
+* Try to fix Prism overlapping random sector core worlds
+* Fix heavy industry targeting priority for invasions
+* Fix growth rates for NPC markets not being applied sometimes
+* Fix Population Upsize starting faction option leading to free industries
+* Fix a fleet assignment text issue
+
 ## v0.9.8b ##
 * Add exerelin_config.json option for player to receive various intel types only once in comm relay range, by NikoTheGuyDude
 * Post-invasion rebellions: Double rebel and player government starting strengths; increase non-player government starting strength 50%
