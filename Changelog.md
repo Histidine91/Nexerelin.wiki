@@ -1,6 +1,16 @@
 _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
-## v0.9.9 (unreleased) ##
+## v0.9.8x2 (2021-03-27, unofficial release) ##
+* Mining rebalance
+    * XP is now 100 + (power*10), was previously 0 + (power*20); also caps at 1500 per run (changable in miningConfig.json)
+    * Danger level is now (hazard-100) x 0.6, was (hazard-100) x 1
+* Support for II's Titan strike option in military options menu
+* Delete copies of core system generation classes
+    * This means changes you make to vanilla's scripts for generating Corvus system etc. will apply to Nex
+* Fix new game crash with Prism-in-hyperspace
+* Fix a potential crash in colony valuator
+
+## v0.9.8x () ##
 ### Gameplay ###
 * Sector generation
     * Add a new game dialog setting: Generate NPC colonies at start (non-random sector only)
