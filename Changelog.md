@@ -10,7 +10,7 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 * Fix new game crash with Prism-in-hyperspace
 * Fix a potential crash in colony valuator
 
-## v0.9.8x () ##
+## v0.9.8x (2021-03-20, Discord beta) ##
 ### Gameplay ###
 * Sector generation
     * Add a new game dialog setting: Generate NPC colonies at start (non-random sector only)
