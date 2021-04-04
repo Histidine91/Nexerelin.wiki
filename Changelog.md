@@ -2,6 +2,8 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 
 ## v0.10 "Demilitarized Zone" (unreleased) ##
 * Updated for Starsector 0.95; various behaviors changed to match vanilla changes
+    * Notable changes from vanilla
+    * Pirate base bounties doubled (even more at level 5)
 
 ### Gameplay ###
 * Invasions have been disabled. Yes, you heard me
@@ -13,10 +15,13 @@ _For changelogs before version 0.8, see [[Pre-0.8 Changelog]]_
 * New insurance system
     * Purchased for specific ships in intel screen (no longer auto-paid by faction), premiums go up and down based on player's ship losses
 	* Old insurance system can be re-enabled with setting `legacyInsurance` in exerelin_config.json
+* Fleet adjustments for new spawning behavior
+    * Invasion, raid, etc. fleets are about 20% smaller but have 25% more autoresolve strength for their size
+    * Special task groups 40% smaller, but ships have two S-mods on average
 * Agents can spend a story point to prevent failure, detection, or both
+* Random sector: Janus Device granted at start
+* Derelict Empire now uses own custom faction; should be stronger and have nicer UI
 * Deciv colony event: Try not to pick a barter commodity the player doesn't have
-* Random sector: Janus Device allowed as a starting item in own faction start
-* Derelict Empire now uses own custom faction; should be stronger
 
 ### Bugfixes ###
 * Fixed agent actions using the fail detection chance when action was successful, and success detection change when action failed
