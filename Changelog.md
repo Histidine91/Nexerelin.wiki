@@ -6,6 +6,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
    * Note: No warranty for or protection against breakage (minor of major) of Galatian Academy quests caused by invasions is provided. Use at your own risk. As always, it is recommended to have played at least one game of Starsector without Nexerelin.
 
 ### Gameplay ###
+* Add a "story victory" for completing the Galatian Academy quest chain up to its existing extent
 * Add "milestone" system (earn story points for doing specific things in the game)
     * Can be disabled in settings.json
 * New insurance system
