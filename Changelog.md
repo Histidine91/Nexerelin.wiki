@@ -12,7 +12,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Purchased for specific ships in intel screen (no longer auto-paid by faction), premiums go up and down based on player's ship losses
     * Old insurance system can be re-enabled with setting `legacyInsurance` in exerelin_config.json
 * Fleet adjustments for new spawning behavior
-    * Invasion, raid, etc. fleets are about 20% smaller but have 25% more autoresolve strength for their size
+    * Invasion, raid, etc. fleets are about 30% smaller but have 43% more autoresolve strength for their size
     * Special task groups 40% smaller, but ships have two S-mods on average
 * Agents can spend a story point to prevent failure, detection, or both
 * Random sector: Janus Device granted at start
