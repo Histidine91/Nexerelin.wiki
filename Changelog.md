@@ -1,14 +1,11 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10 "Demilitarized Zone" (unreleased) ##
+## v0.10 <release name pending> (unreleased) ##
 * Updated for Starsector 0.95; various behaviors updated to match vanilla changes
+   * Note: No warranty for or protection against breakage (minor of major) of Galatian Academy quests caused by invasions is provided. Use at your own risk. As always, it is recommended to have played at least one game of Starsector without Nexerelin.
 
 ### Gameplay ###
-* Invasions have been disabled. Yes, you heard me
-    * Can be turned back on with `enableInvasions` setting in exerelin_config.json, but any breakage of the game is on your head
-        * Re-enabling invasion fleet requests requires editing rules.csv
-        * Invasions will return in a future version
 * Add "milestone" system (earn story points for doing specific things in the game)
     * Can be disabled in settings.json
 * New insurance system
