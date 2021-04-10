@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.0 ##
+## v0.10.0 "Space Hero Academia" (2021-04-11) ##
 * Updated for Starsector 0.95; various behaviors updated to match vanilla changes
    * Note: No warranty for or protection against breakage (minor of major) of Galatian Academy quests caused by invasions is provided. Use at your own risk. As always, it is recommended to have played at least one game of Starsector without Nexerelin.
 
@@ -20,6 +20,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Derelict Empire now uses own custom faction; should be stronger and have nicer UI
 * Deciv colony event: Try not to pick a barter commodity the player doesn't have
 * Pirate base bounties doubled compared to vanilla (even more at level 5)
+* Recovered enemy ships keep their S-mods (can be toggled in settings.json)
 
 ### Bugfixes ###
 * Fixed agent actions using the fail detection chance when action was successful, and success detection change when action failed
@@ -27,7 +28,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix colony expedition's planet naming
 * Don't send expeditions at player autonomous colonies (it just fails immediately anyway)
 
-### Changes from beta 0.9.9 ###
+### Changes from unofficial beta 0.9.9 ###
 * Add protection against invasions messing with Academy story-critical markets
 * Reduce Starfarer mode and tribute income penalties, to account for removal of stability bonus to income
 * Max NPC colony size 10 -> 6 (match restriction on player)
@@ -36,8 +37,11 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add spoiler tag for two milestones
 * Set importance and voice of added market people
 * Delete officer tier description from special forces intel (no longer meaningful)
+* Recovered enemy ships keep their S-mods (can be toggled in settings.json)
 * Fix go back option when using faction directory or fleet request options in field
 * Fix station milestone also granting capital milestone
 * Fix conquest mission minimum level
 * Fix agent order dialog handling of whether to show success chance/allow SP use
 * Fix insurance expiry not listing ships properly
+* Fix colony expedition's planet naming
+* Don't send expeditions at player autonomous colonies (it just fails immediately anyway)
