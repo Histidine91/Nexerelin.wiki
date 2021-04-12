@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10b ##
+## v0.10b (2021-04-12) ##
 * Fix some known and possible crashes from a market with null containing location
 * Apply retroactive-to-existing-saves fix for theme generator crash with secret location
 * Fix not being able to use custom production contracts (was fixed in secret reupload of v0.10, but now nobody should miss it)
