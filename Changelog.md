@@ -1,7 +1,15 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.0 "Space Hero Academia" (2021-04-11) ##
+## v0.10b ##
+* Fix some known and possible crashes from a market with null containing location
+* Apply retroactive-to-existing-saves fix for theme generator crash with secret location
+* Fix not being able to use custom production contracts (was fixed in secret reupload of v0.10, but now nobody should miss it)
+* Fleets can specify that their ship's S-mods should not be kept on recovery (memory flag `$nex_noKeepSMods`)
+* Add settings.json option to disable marking Academy quest locations as story-critical
+    * Also prevents the "visit Academy" bar quest from appearing
+
+## v0.10 "Space Hero Academia" (2021-04-11) ##
 * Updated for Starsector 0.95; various behaviors updated to match vanilla changes
    * Note: No warranty for or protection against breakage (minor of major) of Galatian Academy quests caused by invasions is provided. Use at your own risk. As always, it is recommended to have played at least one game of Starsector without Nexerelin.
 
