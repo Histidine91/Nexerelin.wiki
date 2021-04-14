@@ -1,6 +1,19 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10c (unreleased) ##
+* Add a quest that grants a Remnant contact, with a distinct set of missions
+* Add tutorial custom start
+* Mining players will face hostile parties every so often
+    * Can be modified/disabled in settings.json
+* Modify player power level calc to account for new skill system
+    * Used in vengeance fleets and the new mining harassment feature
+* Fix invasion/raid fleets having bloated numbers of tankers
+* Fix +1 max agents from officer skills not applying
+* Fix one random colony always spawning in new game even when slider was set to zero
+* Fix governorship max size accidentally being set to 6
+* Fix starting number of skill points in Spacer start
+
 ## v0.10b (2021-04-12) ##
 * Fix some known and possible crashes from a market with null containing location
 * Apply retroactive-to-existing-saves fix for theme generator crash with secret location
