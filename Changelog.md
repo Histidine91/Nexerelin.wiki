@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10c (unreleased) ##
+## v0.10.0c (unreleased) ##
 * Add a quest that grants a Remnant contact, with a distinct set of missions
 * Add tutorial custom start
 * Mining players will face hostile parties every so often
@@ -16,6 +16,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix insurance intel not appearing
 * Fix invasion/raid fleets having bloated numbers of tankers
 * Fix +1 max agents from officer skills not applying
+* Prevent getting stuck in new game dialog due to custom start with nonexistent class
 * Fix some cases where things that checked player/officer levels were not updated for level rescaling
 * Fix one random colony always spawning in new game even when slider was set to zero
 * Fix governorship max size accidentally being set to 6
