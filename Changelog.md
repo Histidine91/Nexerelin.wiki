@@ -6,10 +6,17 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add tutorial custom start
 * Mining players will face hostile parties every so often
     * Can be modified/disabled in settings.json
-* Modify player power level calc to account for new skill system
-    * Used in vengeance fleets and the new mining harassment feature
+* Add two new player milestones for agents
+* SRA's Redwings Command spawns in random sector
+* Synchrotron and catalytic core work on station-only markets
+    * The better solution would be to make stations all have the no atmosphere condition, but that's too big a change right now
+* Fix/improve fuel production seeding in random sector
+    * Make sure synchrotron gets placed where it actually functions, and try to place fuel production accordingly
+    * Hegemony gets a synchrotron, matching non-random sector
+* Fix insurance intel not appearing
 * Fix invasion/raid fleets having bloated numbers of tankers
 * Fix +1 max agents from officer skills not applying
+* Fix some cases where things that checked player/officer levels were not updated for level rescaling
 * Fix one random colony always spawning in new game even when slider was set to zero
 * Fix governorship max size accidentally being set to 6
 * Fix starting number of skill points in Spacer start
