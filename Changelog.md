@@ -4,8 +4,9 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 ## v0.10.0d (2021-04-17) ##
 * Disrupt competitor mission: Scale payout with target defenses; dialog gives more information
 * Colonies created by NPC expeditions cease hazard pay when reaching size 5
+* Partial fix for handling of Shadowyards modular fab series in random sector
+* Fix duplication of Shadowyards' Redwings Command in random sector
 * Fix Gun Barrel Sequence milestone being granted by NPC agent actions
-* Workaround crash in market builder's handling of Shadowyards modular fabs, proper fix next time
 * Fix player having to pay for accumulated hazard pay debt on market takeover
 * Fix player outposts being targeted for missions
 
