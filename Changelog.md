@@ -1,6 +1,12 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.0e (unreleased) ##
+* Fix insurance not actually taking or paying out money
+* Fix null exception when failing to get faction for mining harassment fleet
+* Fix NPC colonies almost instantly reaching size 4
+* Fix story point use not fully guaranteeing agent ship procurement action
+
 ## v0.10.0d (2021-04-17) ##
 * Disrupt competitor mission: Scale payout with target defenses; dialog gives more information
 * Colonies created by NPC expeditions cease hazard pay when reaching size 5
