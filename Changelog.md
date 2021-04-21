@@ -1,11 +1,14 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.0e (unreleased) ##
+## v0.10.0e (2021-04-21) ##
+* Show player's current credits in insurance intel
 * Fix insurance not actually taking or paying out money
 * Fix null exception when failing to get faction for mining harassment fleet
 * Fix NPC colonies almost instantly reaching size 4
 * Fix story point use not fully guaranteeing agent ship procurement action
+* Tutorial start: Fix having an extra skill point, not having Follow Me command
+* Fix an odd NPE in SetMarketOwner command caused by a ghost Galatia Academy
 
 ## v0.10.0d (2021-04-17) ##
 * Disrupt competitor mission: Scale payout with target defenses; dialog gives more information
