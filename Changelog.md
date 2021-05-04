@@ -38,6 +38,9 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix milestone award not notifying player of new story points
 * Fix version checker URL for Starsector version
 
+### Modding ###
+* Add settings.json options for population growth mult and max size on station-only colonies
+
 ## v0.10.0e (2021-04-21) ##
 * Show player's current credits in insurance intel
 * Fix insurance not actually taking or paying out money
