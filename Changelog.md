@@ -1,6 +1,43 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.1 "Buttons, Buttons, Buttons" (unreleased) ##
+### Gameplay ###
+* Remnant contact modifications:
+    * First mission appears in bar rather than on docking
+    * Contact appears in intel screen
+    * Workaround for Remnant custom production contract being offered only once
+        * This fix is not retroactive; to fix existing saves, use console command provided on forum
+    * Custom production contract cost mult 1.2 -> 1.4, surplus ship cost mult 0.8 -> 1.0, AI core cost mult 1 -> 2
+* Add skip story option to new game (marks all Academy quests as completed and grants gate travel)
+* Remove minimum relationship requirement for Prism's High-End Seller
+* Random sector: Let player planet seed two industries at start
+* Can't transfer colonies to Reparations Society in non-random sector (cheap fix until I work out intended behavior)
+* Random sector: Try to not accumulate debt during new game time pass if starting colony is unprofitable
+* A colony's free port setting will no longer be changed due to falling under the control of a pirate-type faction, if the colony existed at start of game
+
+### GUI ###
+* Add a GUI system for new game dialog
+
+### Text ###
+* Rename agents to operatives (disambiguate from the contact rank)
+* Update calculation for orphans made from raids
+
+### Fixes ###
+* Fix a potential post-invasion crash
+* Fix a potential punitive expedition crash
+* Fix agent abort action also canceling the queued action
+* Update/fix tribute check
+* Fix starting d-mods from new game option being added to fleet multiple times
+* Fix getting stuck in dialog after remote colony autonomy option
+* Fix officers being returned to their ships after permadeath
+    * Also make unremovable officers not killable
+* Fix Hegemony rep being clamped to zero or better on new game
+* Fix random sector terran-eccentric worlds having mirror and shade entities but not the market condition
+* Fix lower relations action not displaying relationship change on failure properly
+* Fix milestone award not notifying player of new story points
+* Fix version checker URL for Starsector version
+
 ## v0.10.0e (2021-04-21) ##
 * Show player's current credits in insurance intel
 * Fix insurance not actually taking or paying out money
