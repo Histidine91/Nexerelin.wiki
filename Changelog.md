@@ -1,7 +1,15 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.1 "Buttons, Buttons, Buttons" (unreleased) ##
+## v0.10.1 "Buttons, Buttons, Buttons" (2021-05-08) ##
+### Changes since Discord beta v0.10.0x ###
+* Fix Remnant contact mission 1 becoming inaccessible if not viewed immediately
+* Fix Starfarer mode colony growth penalty applying even when the mode is off
+* Fix autonomous colonies trying (and failing) to grow past limit
+* Fix player's starting colony in random sector being seeded with 3 industries instead of 2
+* Fix new game faction toggle not being scrollable
+* Add tooltip for random start location option
+
 ### Gameplay ###
 * Remnant contact modifications:
     * First mission appears in bar rather than on docking
