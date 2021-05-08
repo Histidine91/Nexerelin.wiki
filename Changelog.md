@@ -8,6 +8,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix autonomous colonies trying (and failing) to grow past limit
 * Fix player's starting colony in random sector being seeded with 3 industries instead of 2
 * Fix new game faction toggle not being scrollable
+* Fix tactical bombardment incrementing player's 'atrocity' count
 * Add tooltip for random start location option
 
 ### Gameplay ###
