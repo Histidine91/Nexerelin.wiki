@@ -1,6 +1,18 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.1b (2021-05-14) ##
+* New invasion, rebellion intel icons by ThePinkPanzer
+* When giving marines to fight a rebellion, concentrate XP in remaining marines
+* Conquest missions last twice as long
+* Fix double bombardment bug
+* Fix some fleet size multipliers using old values for doctrine effect on fleet size
+* Fix being able to repeat operative action while not having enough credits
+* Fix free operative actions being disallowed if player has negative credits
+* Fix random relations and faction respawn setting not displaying proper values on returning to screen
+* Add story disable warning to random sector toggle
+* Update some instances of operatives still being called agents
+
 ## v0.10.1 "Buttons, Buttons, Buttons" (2021-05-08) ##
 ### Changes since Discord beta v0.10.0x ###
 * Fix Remnant contact mission 1 becoming inaccessible if not viewed immediately
