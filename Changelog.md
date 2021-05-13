@@ -5,6 +5,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * New invasion, rebellion intel icons by ThePinkPanzer
 * When giving marines to fight a rebellion, concentrate XP in remaining marines
 * Conquest missions last twice as long
+* Deciv colony barter event: Do a better job of picking commodities the player actually has
 * Fix double bombardment bug
 * Fix some fleet size multipliers using old values for doctrine effect on fleet size
 * Fix being able to repeat operative action while not having enough credits
