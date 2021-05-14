@@ -7,6 +7,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Conquest missions last twice as long
 * Deciv colony barter event: Do a better job of picking commodities the player actually has
 * Fix double bombardment bug
+* Fix rebellions not applying the market condition
 * Fix some fleet size multipliers using old values for doctrine effect on fleet size
 * Fix being able to repeat operative action while not having enough credits
 * Fix free operative actions being disallowed if player has negative credits
