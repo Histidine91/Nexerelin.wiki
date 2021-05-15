@@ -1,6 +1,10 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.1c (2021-05-16) ##
+* Fix vengeance fleets not following player or even leaving their origin system (bug introduced with Starsector 0.95)
+* Agent orders dialog and fleet requests use a GUI map to pick destination
+
 ## v0.10.1b (2021-05-14) ##
 * New invasion, rebellion intel icons by ThePinkPanzer
 * When giving marines to fight a rebellion, concentrate XP in remaining marines
