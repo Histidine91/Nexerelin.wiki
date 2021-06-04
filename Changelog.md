@@ -1,6 +1,61 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.2 "Mercenaries and Patriots" (2021-06-05) ##
+### Gameplay ###
+* Make rebellions OP
+    * Max time 6 months -> 2 years
+    * Combat damage/turn reduced 33% (so rebellion lasts longer)
+    * Industry disruption more likely to succeed, last longer on average, max time 90 -> 120 days
+    * Halve effects of delivering arms to government (but not rebels)
+* Hireable mercenary companies can be recruited through certain parties on comm boards
+* Response fleets will appear when player takes military action against a market
+    * Requires a Patrol HQ, Military Base or High Command to spawn (higher level structure spawns larger fleet)
+	* Fleets only spawn against player (not NPCs), and will not appear outside of the military options dialog menu (how this may be cheesed is left as an exercise for the reader)
+* Successful invasions cause an additional 2 recent unrest if defending faction was the market's original owner
+* Can't stabilize market for some time after successful invasion (number of weeks depending on market size)
+    * Can be modified in `settings.json`
+* Reduce unrest removal from stabilization package, 3 -> 2
+* Remnants set as a no-relationship-sync faction in their faction config
+    * This means that commissioned players can befriend them, but the commissioning faction's relations will remain unchanged
+    * Also player won't become friendly to Remnants from having TT commission
+* Special task groups slightly larger (does not affect existing fleets in saves), have fewer non-combat ships, have more officers
+* Revise conquest victory requirements
+    * Faction/alliance must have 50.1% of total market size, or two-thirds of the markets with heavy industry
+    * Total only counts factions eligible to win
+    * Also change victory texts to resemble their requirements more
+* Change some settings from vanilla:
+    * Battlestations now have level 2 officer, star fortresses have level 4 (from no officer)
+    * Level 2 admin salary 10k (from 25k)
+    * Pirate base timeout before raids are allowed 3-7 months (from 6-18)
+* Player can buy the cores from an admin in Remnant contact mission 1
+* Invasion fleets can exceed fleet size cap by 20% of currently specified cap in settings.json
+* Vengeance fleets have some S-mods, more at higher vengeance levels and when the relevant Unofficial New Game Plus rule is selected
+* Tactical bombardment mission (from bars/contacts) should have extra payment depending on projected fuel cost
+* Agent story point options (particularly guaranteed success) increase chance of agent injury
+   
+### GUI ###
+* Add GUI for new game ship selection
+* When giving agent a travel order, automatically pop up destination map
+
+### Fixes ###
+* Try to fix infinite loop causing a rare hang in deciv planet encounter
+* Fix non-player admins vanishing when changed for whatever reason (in particular when captured by player)
+* Fix station battles not using some Nexerelin encounter logic
+* Fix some inconsistency with vanilla behavior when taking military action against a market
+* Fix non-functional agent injury behavior
+* Fix special task groups responding to invasion of unrelated faction
+* Fix not being able to store automated ships on some player faction colonies/outposts
+* Maybe fix too many stations spawning in random sector
+* Fix ship graveyard in random sector being mostly or entirely civilian ships
+* Fix erroneous credit loss message being printed if player renounces governorship
+
+### Modding ###
+* New faction config settings: `stabilizeCommodities` (array), `invasionOnlyRetake` (boolean)
+    * The latter makes factions not invade any market they didn't originally hold
+* Configuration for the new mercenary companies in `data/config/exerelin/mercConfig.json`
+* Don't transfer submarkets on market capture, if the submarket definition in the CSV specifies a faction
+
 ## v0.10.1c (2021-05-16) ##
 * Agent orders dialog and fleet requests use a GUI map to pick destination
 * Fix vengeance fleets not following player or even leaving their origin system (bug introduced with Starsector 0.95)
