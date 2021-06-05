@@ -1,7 +1,11 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.2 "Mercenaries and Patriots" (2021-06-05) ##
+## v0.10.2b (2021-06-05) ##
+* Fix CTD after destroying a pirate/Pather popup base
+* Fix broken Templar faction config (note: Templars not officially updated yet)
+
+## v0.10.2 "Mercenaries and Patriots" (Discord-only, 2021-06-04) ##
 ### Gameplay ###
 * Make rebellions OP
     * Max time 6 months -> 2 years
