@@ -1,6 +1,12 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.2c (2021-06-12) ##
+* Random start ship generator has a chance to pick phase ships based on faction's doctrine
+* Remnant ships that cannot be recovered normally will also not appear in Remnant contact custom production contract
+* Fix stack overflow and simplify handling of response fleets persisting
+* Fix merc fleets available for hire losing S-mods on save/load
+
 ## v0.10.2b (2021-06-05) ##
 * Fix CTD after destroying a pirate/Pather popup base
 * Fix broken Templar faction config (note: Templars not officially updated yet)
