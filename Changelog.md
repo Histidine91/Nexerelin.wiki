@@ -1,6 +1,44 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v?? (unreleased) ##
+* Gameplay
+    * Rework recent unrest effect from player raids 
+        * Now still in 1-3 range, instead of being directly based on raid strength ratio, it counts the number of marine icons used
+        * Every 3 icons adds one point of unrest
+        * Effect is also floored based on the danger level of the objectives, so hitting an Extreme danger target will always apply 3 points of unrest
+    * Player can request colony fleets and send them to any surveyed planet
+    * Revise/refactor conquest victory requirements and externalize thresholds to settings.json
+        * Now the largest faction must also be at least twice as big as the runner-up to win by market size
+    * Lower cooldown for NPC relief fleets
+        * Was 30 * size, now 20 * (size + 1)
+    * VIC mod support
+        * VIC can sometimes use regular sat bomb instead of virus bomb
+        * NPC markets will build relevant structures in response to viral contamination
+        * Random sector will generate VIC structures
+    * Rebellion suppression fleets' scaling changed; no longer become ridiculously large with the biggest markets
+    * Remnant contact mission 1 tries to pick markets within a certain range of ground defense strengths
+    * Player outposts now have spaceport (can be used for functions requiring a dock, like logistics hullmods)
+        * Does not affect existing outposts in saves
+    * Random sector tries to make factions which also spawn their own systems/markets less bloated
+    * Add a bit of random variance to vengeance fleet spawn times
+    * Hegemony and Persean League like each other less
+* Fixes
+    * Fix remaining case of freeze on deciv planet encounter
+    * Fix a temporary memory leak in new game
+    * Fix automated ships not being storable at outposts or autonomous colonies
+    * Fix cloning merc officers by storing their ships
+    * Fix being able to buy colony governorship at negative price
+    * Fix Derelict Empire not knowing ships with Archean Order TC
+    * NPC colony expeditions don't target systems cut off from hyper, or planets marked as invalid targets for random mission locations
+    * Fix error messages when opening comm link with Remnant station while non-hostile
+* UI/Text
+    * Invasion intel nofification plays colony threat sound when commissioning faction is targeted
+    * Improve tutorial start's explanation of its bugs
+    * Tweak a Midnight dialog
+    * Update some credits
+    * Show the number of ships player will have after hiring a mercenary company (to help avoid going over the limit)
+
 ## v0.10.2c (2021-06-12) ##
 * Random start ship generator has a chance to pick phase ships based on faction's doctrine
 * Remnant ships that cannot be recovered normally will also not appear in Remnant contact custom production contract
