@@ -22,6 +22,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
         * Does not affect existing outposts in saves
     * Random sector tries to make factions which also spawn their own systems/markets less bloated
     * Add a bit of random variance to vengeance fleet spawn times
+    * Add Waystations to both Luddic Path planets, gamma core to Sindria's High Command
     * Hegemony and Persean League like each other less
 * Fixes
     * Fix remaining case of freeze on deciv planet encounter
@@ -32,12 +33,15 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Fix Derelict Empire not knowing ships with Archean Order TC
     * NPC colony expeditions don't target systems cut off from hyper, or planets marked as invalid targets for random mission locations
     * Fix error messages when opening comm link with Remnant station while non-hostile
+    * Try to keep colony expedition fleets from getting distracted while in target system
 * UI/Text
     * Invasion intel nofification plays colony threat sound when commissioning faction is targeted
     * Improve tutorial start's explanation of its bugs
     * Tweak a Midnight dialog
     * Update some credits
     * Show the number of ships player will have after hiring a mercenary company (to help avoid going over the limit)
+* Modding
+    * Add `nex_preferredAdmin` and `nex_preferredAdmin_factionId` memory keys (for PersonAPIs) to enforce specific admins on markets
 
 ## v0.10.2c (2021-06-12) ##
 * Random start ship generator has a chance to pick phase ships based on faction's doctrine
