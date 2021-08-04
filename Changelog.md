@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v?? (unreleased) ##
+## v0.10.2d (unreleased) ##
 * Gameplay
     * Rework recent unrest effect from player raids 
         * Now still in 1-3 range, instead of being directly based on raid strength ratio, it counts the number of marine icons used
