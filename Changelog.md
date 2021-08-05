@@ -1,7 +1,12 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.2d (unreleased) ##
+## v0.10.2e (2021-08-06) ##
+* Fix broken fleet previews
+* NPC colony expditions: Fix relationship requirement to invade a queue-jumping player colony (now needs inhospitable instead of neutral)
+    * Also reduce rep penalty for queue jumping (15 -> 10)
+
+## v0.10.2d (Discord-only, 2021-08-05) ##
 * Gameplay
     * Rework recent unrest effect from player raids 
         * Now still in 1-3 range, instead of being directly based on raid strength ratio, it counts the number of marine icons used
