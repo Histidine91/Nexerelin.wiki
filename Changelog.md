@@ -1,6 +1,24 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.3 "SpaceLand Battle" (unreleased) ##
+* Gameplay
+    * Add new invasion system, as a turn-based tactical minigame
+        * It's quite complex, so read the help panel in the intel item and consult the tooltips for help; don't be afraid to explore
+        * Old invasion system can be enabled with `legacyInvasions` setting in exerelin_config.json
+    * Allow own faction start in non-random sector (will try to find a decent starting planet for player in/near core worlds)
+    * Invasion fleet target priority uses inverse square distance (previously just inverse distance)
+    * Agents have an "internal security mode" toggle that lets them automatically clean up Pather cells and find pirate bases when idle
+* Fixes
+    * Don't target hyperspace markets for invasions etc. (can cause a CTD)
+    * Fix operative's repeat action creating a 'ghost' action that doesn't appear in operative intel
+    * Fix response fleets never being afraid of player
+    * Fix Low Profile trait not actually having an effect on invasion targeting
+    * Raids don't do anything to markets that were captured by a friendly faction just before the raid fleet does its thing
+    * Fix Heavy Industry own faction starting bonus not upgrading existing HI to Orbital Works
+    * Relief fleet only triggers rep gain if unrest removal was not zero
+    * Maybe fix an issue where factions remain hostile after claiming a ceasefire due to max rep
+
 ## v0.10.2e (2021-08-06) ##
 * Fix broken fleet previews
 * NPC colony expditions: Fix relationship requirement to invade a queue-jumping player colony (now needs inhospitable instead of neutral)
