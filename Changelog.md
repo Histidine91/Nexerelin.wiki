@@ -15,6 +15,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Add a rare type of high-level military bounty
     * Replace 25% of starting supplies in super ship starts with heavy machinery
     * Derelict Empire markets transfer their invasion point output to human factions (specifically the market's "original" owner)
+    * Factions wait 25% longer on average before sending expeditions against pirate/Pather bases
 * Fixes
     * Don't target hyperspace markets for invasions etc. (can cause a CTD)
     * Fix operative's repeat action creating a 'ghost' action that doesn't appear in operative intel
@@ -28,7 +29,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Fix Heavy Industry own faction starting bonus not upgrading existing HI to Orbital Works
     * Relief fleet only triggers rep gain if unrest removal was not zero
     * Try to prevent a case where raid condition sticks around a bit longer than it should
-    * Maybe fix an issue where factions remain hostile after claiming a ceasefire due to max rep
+    * Fix merc ship tooltips not being visible in company list panel
 * Text
     * Change synchrotron's "no planet" limitation text to "standalone station"
 * Modding
