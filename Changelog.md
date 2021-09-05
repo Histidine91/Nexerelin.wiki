@@ -2,38 +2,47 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ## v0.10.3 "SpaceLand Battle" (unreleased) ##
-* Gameplay
-    * Add new invasion system, as a turn-based tactical minigame
-        * It's quite complex, so read the help panel in the intel item and consult the tooltips for help; don't be afraid to explore
-        * Old invasion system can be enabled with `legacyInvasions` setting in exerelin_config.json
-        * Currently NPC invasions use the old system regardless
-    * Allow own faction start in non-random sector (will try to find a decent starting planet for player in/near core worlds)
-    * Rebellion suppression fleet interval size 60 -> 120
-    * Invasion fleet target priority uses inverse square distance (previously just inverse distance)
-    * Don't spawn response fleets from hidden markets (e.g. popup pirate bases)
-    * Agents have an "internal security mode" toggle that lets them automatically clean up Pather cells and find pirate bases when idle
-    * Add a rare type of high-level military bounty
-    * Replace 25% of starting supplies in super ship starts with heavy machinery
-    * Derelict Empire markets transfer their invasion point output to human factions (specifically the market's "original" owner)
-    * Factions wait 25% longer on average before sending expeditions against pirate/Pather bases
-* Fixes
-    * Don't target hyperspace markets for invasions etc. (can cause a CTD)
-    * Fix operative's repeat action creating a 'ghost' action that doesn't appear in operative intel
-    * Fix response fleets never being afraid of player
-    * Fix Low Profile trait not actually having an effect on invasion targeting
-    * Fix merc fleet sizes being affected by market fleet size mult, no more easy huge merc companies for you
-        * Increase `extraFP` value of merc companies that use them, to compensate
-    * Fix merc officers potentially being stuck on a player ship forever when contract ends, if they lost their original ship and were reassigned
-    * Fix cases of player potentially getting stuck when interrogated by special task group
-    * Raids don't do anything to markets that were captured by a friendly faction just before the raid fleet does its thing
-    * Fix Heavy Industry own faction starting bonus not upgrading existing HI to Orbital Works
-    * Relief fleet only triggers rep gain if unrest removal was not zero
-    * Try to prevent a case where raid condition sticks around a bit longer than it should
-    * Fix merc ship tooltips not being visible in company list panel
-* Text
-    * Change synchrotron's "no planet" limitation text to "standalone station"
-* Modding
-    * 'Z key' campaign menu now uses rules.csv (allows third-party additions if needed)
+### Changes from beta 0.10.2x
+* Modified ground battle GUI (smaller rectangles with different layout), tries to avoid issues like text wrapping
+* Non-random sector own faction start fixes
+    * Homeworld picker now obeys new game seed
+    * Clean up derelicts and Remnants from starting system
+    * Fix system not being explored at game start
+* Actually fix the Midnight Dissonant dialog bug
+* Ground battle: Fix oversized units sometimes being generated for defender
+
+### Gameplay
+* Add new invasion system, as a turn-based tactical minigame
+    * It's quite complex, so read the help panel in the intel item and consult the tooltips for help; don't be afraid to explore
+    * Old invasion system can be enabled with `legacyInvasions` setting in exerelin_config.json
+    * Currently NPC invasions use the old system regardless
+* Allow own faction start in non-random sector (will try to find a decent starting planet for player in/near core worlds)
+* Rebellion suppression fleet interval size 60 -> 120
+* Invasion fleet target priority uses inverse square distance (previously just inverse distance)
+* Don't spawn response fleets from hidden markets (e.g. popup pirate bases)
+* Agents have an "internal security mode" toggle that lets them automatically clean up Pather cells and find pirate bases when idle
+* Add a rare type of high-level military bounty
+* Replace 25% of starting supplies in super ship starts with heavy machinery
+* Derelict Empire markets transfer their invasion point output to human factions (specifically the market's "original" owner)
+* Factions wait 25% longer on average before sending expeditions against pirate/Pather bases
+### Fixes
+* Don't target hyperspace markets for invasions etc. (can cause a CTD)
+* Fix operative's repeat action creating a 'ghost' action that doesn't appear in operative intel
+* Fix response fleets never being afraid of player
+* Fix Low Profile trait not actually having an effect on invasion targeting
+* Fix merc fleet sizes being affected by market fleet size mult, no more easy huge merc companies for you
+    * Increase `extraFP` value of merc companies that use them, to compensate
+* Fix merc officers potentially being stuck on a player ship forever when contract ends, if they lost their original ship and were reassigned
+* Fix cases of player potentially getting stuck when interrogated by special task group
+* Raids don't do anything to markets that were captured by a friendly faction just before the raid fleet does its thing
+* Fix Heavy Industry own faction starting bonus not upgrading existing HI to Orbital Works
+* Relief fleet only triggers rep gain if unrest removal was not zero
+* Try to prevent a case where raid condition sticks around a bit longer than it should
+* Fix merc ship tooltips not being visible in company list panel
+### Text
+* Change synchrotron's "no planet" limitation text to "standalone station"
+### Modding
+* 'Z key' campaign menu now uses rules.csv (allows third-party additions if needed)
 
 ## v0.10.2e (2021-08-06) ##
 * Fix broken fleet previews
