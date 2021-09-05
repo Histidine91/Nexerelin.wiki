@@ -8,6 +8,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Homeworld picker now obeys new game seed
     * Clean up derelicts and Remnants from starting system
     * Fix system not being explored at game start
+* Fix crash when repeating agent action
 * Actually fix the Midnight Dissonant dialog bug
 * Ground battle: Fix oversized units sometimes being generated for defender
 
