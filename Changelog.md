@@ -2,7 +2,20 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ## v0.10.3 "SpaceLand Battle" (unreleased) ##
-### Changes from beta 0.10.2x
+### Changes in beta 0.10.2y -> 0.10.3
+* Add Monstrous diplomacy trait
+* Ground battle fixes and improvements
+    * Reduce heavy unit strength to 5.5× marine strength (from 6×), increase drop cost mult to 1.3× (from 1.25×)
+    * EW ability has same space superiority requirement as bombardment (prevents random loitering patrols from allowing defender to use it)
+    * Add a bonus from FPE's Imperial Defensive Works condition
+    * Fleet support per-unit bonus capped at unit's base strength
+    * Fix a memory leak	
+    * Hax fix for ClassCastException experienced by some users
+    * Don't resolve unit movements if they're currently reorganizing
+    * Don't allow quick move if insufficient supplies
+    * Fix tactical/saturation bombardments from other battles being logged
+
+### Changes in beta 0.10.2x -> 0.10.2y
 * Modified ground battle GUI (smaller rectangles with different layout), tries to avoid issues like text wrapping
 * Non-random sector own faction start fixes
     * Homeworld picker now obeys new game seed
