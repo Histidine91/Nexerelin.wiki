@@ -7,8 +7,9 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Reduce vengeance generation from raids (now uses market size instead of square of size)
     * Level 1 vengeance fleets slightly stronger
     * Don't use vengeance greeting in comm link for special task groups
-* Change Persean League's morality value from good to neutral
+* Rebel ground battle strength 0.8 -> 0.5
 * Stolen merc ships have their merc officer (if any) removed when contract ends
+* Change Persean League's morality value from good to neutral
 * Improve placement of ground battle industries
 * Add more help info on ground battles
 * Fix player tracker null pointer on some invasions
