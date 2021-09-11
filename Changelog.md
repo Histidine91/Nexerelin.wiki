@@ -1,7 +1,20 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.3 "SpaceLand Battle" (unreleased) ##
+## v0.10.3b (2021-09-11) ##
+* Vengeance changes
+    * Vengeance fleets required to next vengeance level 3 -> 2
+    * Reduce vengeance generation from raids (now uses market size instead of square of size)
+    * Level 1 vengeance fleets slightly stronger
+    * Don't use vengeance greeting in comm link for special task groups
+* Change Persean League's morality value from good to neutral
+* Stolen merc ships have their merc officer (if any) removed when contract ends
+* Improve placement of ground battle industries
+* Add more help info on ground battles
+* Fix player tracker null pointer on some invasions
+* Fix ground battle arrow drawing on station-only maps
+
+## v0.10.3 "SpaceLand Battle" (Discord-only, 2021-09-08) ##
 ### Changes from beta 0.10.2y -> 0.10.3
 * Add Monstrous diplomacy trait
 * Offensive fleets have fewer tankers/freighters; mining fleets have fewer freighters
