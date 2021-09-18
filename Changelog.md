@@ -1,6 +1,25 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.3c (2021-09-18) ##
+* Ground battle:
+    * Military-type structures will not be disrupted by fire support
+    * NPCs can't use fire support ability on invalid targets
+	* Militia being "unleashed" (able to move to other industries) now reported in intel popup and log, reduce turns needed (now market size×2, was 15 + size×4)
+	* Agents display info on the local garrison in their intel item
+	* Fix CTD when rebel units don't have a faction defined
+    * Don't play combat sound on turn update if no combat occurred the last turn
+* Mercenaries:
+    * Increase average S-mods of most merc companies by 1
+    * Theft prevention: Merc ships can't be sold (transaction will be reversed immediately), and will disappear at contract end if placed in storage
+* Add a historian offer for finding coronal hypershunts
+* Add a "surprise" for finding a shunt (with or without historian)
+* If sat bombing leaves a market over its max industry count, the cheapest industry will be removed
+* Add "Militia Power" UNGP rule
+* Don't launch faction respawn invasions if `enableInvasions` is false in config
+* Ceasefire offers can be handled directly from the popup dialog
+* Victory state can be removed from the intel item; removed the old console command to do this
+
 ## v0.10.3b (2021-09-11) ##
 * Vengeance changes
     * Vengeance fleets required to next vengeance level 3 -> 2
