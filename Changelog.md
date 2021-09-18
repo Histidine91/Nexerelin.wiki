@@ -5,9 +5,9 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Ground battle:
     * Military-type structures will not be disrupted by fire support
     * NPCs can't use fire support ability on invalid targets
-	* Militia being "unleashed" (able to move to other industries) now reported in intel popup and log, reduce turns needed (now market size×2, was 15 + size×4)
-	* Agents display info on the local garrison in their intel item
-	* Fix CTD when rebel units don't have a faction defined
+    * Militia being "unleashed" (able to move to other industries) now reported in intel popup and log, reduce turns needed (now market size×2, was 15 + size×4)
+    * Agents display info on the local garrison in their intel item
+    * Fix CTD when rebel units don't have a faction defined
     * Don't play combat sound on turn update if no combat occurred the last turn
 * Mercenaries:
     * Increase average S-mods of most merc companies by 1
@@ -15,7 +15,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add a historian offer for finding coronal hypershunts
 * Add a "surprise" for finding a shunt (with or without historian)
 * If sat bombing leaves a market over its max industry count, the cheapest industry will be removed
-* Add "Militia Power" UNGP rule
+* Add "Militia Power" rule for Unofficial New Game Plus
 * Don't launch faction respawn invasions if `enableInvasions` is false in config
 * Ceasefire offers can be handled directly from the popup dialog
 * Victory state can be removed from the intel item; removed the old console command to do this
