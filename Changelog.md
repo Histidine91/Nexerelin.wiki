@@ -1,6 +1,73 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.3d (unreleased) ##
+### Gameplay ###
+* Ground battles
+    * Implement ground battles for NPC invasions
+        * These will obey the legacyInvasions setting as well
+        * Also change invasion marine counts to use a total figure (across all fleets) instead of per-fleet
+            * This also affects legacy mode; please inform me if invasion success rate changes significantly
+    * Add a sneak attack bonus if player reached the target undetected and without combat
+    * Reduce defence bonus of most military structures slightly
+    * EW ability reduces effect of ground defenses/heavy batteries by 30% (was 25%)
+    * AI adjustments
+    * Add a tutorial/story mission
+* New game stuff
+    * Start with a contact on starting planet
+    * Non-random sector: Hegemony starts hostile to League, and Tri-Tachyon to Luddic Church (to mimic vanilla starting hostility events)
+    * Random sector/own faction start: Optimize core system finder a bit, don't pick systems with plaguebearer
+    * Use a couple more station images in random sector
+    * Skip story option starts with the three potential story contacts available
+        * Also sets up academy properly, if player should choose to visit
+* Rebellions: Increase initial strength of rebellions (except those caused by successful invasion), reduce and cap effect + heavy arms cargo of suppression fleets
+* Add a station construction mission for pirates and Remnants
+* Operatives' destroy commodity action stacks between multiple operatives
+* Deciv colony 'revival' event is now permanent until accepted; adds an intel event for player to find it again
+* Player-requested colony fleets are always from player faction, even if launched from commissioning faction's market
+* Get story point refund if officers (mentored and/or with elite skills) are lost
+* Add handling for special task groups that have lost their faction
+* Hypershunt special encounter has Remnant faction, to avoid some weirdness
+* If not killed, hypershunt special encounter will try to hang around the shunt instead of despawning
+
+### GUI ###
+* New, improved faction directory
+* Ground battle 
+    * Defence modifiers are shown on unit card
+    * Add a settings.json option to include estimated fleet support effect in unit strength display (default off)
+    * Operatives can show enemy morale levels
+    * Fix text wrapping for some really big numbers
+* Rebellions: don't report disruption failure unless event is important to player in some way
+* Some image+text elements that had a tooltip for the text now have it applied to the image as well
+
+### Text ###
+* Fix broken string in agent garrison estimate
+* Adjust/fix various bits of dialog
+* Remove some bits of debug logging
+* Don't print credit loss text on buying governorship, if price is zero
+* Fix chance of using predefined alliance name (it claims to be 1 in config but was actually functionally hardcoded to 0.5)
+
+### Bugfixes ###
+* Ground battles
+    * Fix morale effects of hazard rating breaking if any units were undeployed
+    * Fix a crash experienced by some users with ground battles on Luddic Church market
+    * Fix NPC abilities sometimes breaking
+* Fix colonies from colony expedition fleets becoming huge instantly
+* Fix VIC using virus bomb when event claims to be a regular sat bomb
+* Fix Derelict Empire crash on startup due to heavy industry raiding anti-exploit
+* Fix Pather cell infiltrations from internal security mode not actually costing any credits
+* Remnant surplus ship offer won't pick non-recoverable ships (e.g. Timeless)
+* Can't abandon story-critical markets (can cause missions to silently fail to generate)
+    * Can be overriden with the `allowInvadeStoryCritical` setting
+* Fix the A-Team milestone not being awarded if any player officers are below max level
+* Civilian capitals don't count for the 'kill a capital' milestone
+
+### Modding ###
+* Add a `noStartingContacts` setting to faction configs
+* New method for how ground battle plugins read defence bonuses (old one is deprecated)
+* Prism Freeport checking for HVB completion with Bounties Expanded
+* Fix faction config data being duplicated if another mod (i.e. Vayra's Sector) reloads it
+
 ## v0.10.3c (2021-09-18) ##
 * Ground battle:
     * Military-type structures will not be disrupted by fire support
