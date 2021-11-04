@@ -22,6 +22,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
         * Also sets up academy properly, if player should choose to visit
 * Rebellions: Increase initial strength of rebellions (except those caused by successful invasion), reduce and cap effect + heavy arms cargo of suppression fleets
 * Add a station construction mission for pirates and Remnants
+* Bounties no longer a priority mission for Remnant contact
 * Operatives' destroy commodity action stacks between multiple operatives
 * Deciv colony 'revival' event is now permanent until accepted; adds an intel event for player to find it again
 * Player-requested colony fleets are always from player faction, even if launched from commissioning faction's market
