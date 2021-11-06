@@ -40,6 +40,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Fix text wrapping for some really big numbers
 * Rebellions: don't report disruption failure unless event is important to player in some way
 * Some image+text elements that had a tooltip for the text now have it applied to the image as well
+* Add a continue/leave screen after confirming fleet request, to make it clearer and avoid accidental request stacking
 
 ### Text ###
 * Fix broken string in agent garrison estimate
