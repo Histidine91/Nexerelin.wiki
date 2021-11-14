@@ -20,7 +20,12 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Use a couple more station images in random sector
     * Skip story option starts with the three potential story contacts available
         * Also sets up academy properly, if player should choose to visit
-* Rebellions: Increase initial strength of rebellions (except those caused by successful invasion), reduce and cap effect + heavy arms cargo of suppression fleets
+    * "Solo frigate" start renamed to "Frigate (classic)", now includes vanilla tutorial starting frigate pairs
+* Rebellion improvements
+    * Increase initial strength of rebellions (except those caused by successful invasion)
+    * Reduce and cap effect + heavy arms cargo of suppression fleets
+    * Instigate rebellion action gets bonus chance of success in 'liberation' cases
+        * Initial rebel strength mult for rebellions by market's original faction also applied (with smaller mult) when current faction is not original faction, and rebel faction is a third party
 * Add a station construction mission for pirates and Remnants
 * Bounties no longer a priority mission for Remnant contact
 * Operatives' destroy commodity action stacks between multiple operatives
@@ -33,6 +38,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ### GUI ###
 * New, improved faction directory
+    * Can search for planets with certain industries (heavy industry, fuel production, military base, and IndEvo's academy and restoration docks)
 * Ground battle 
     * Defence modifiers are shown on unit card
     * Add a settings.json option to include estimated fleet support effect in unit strength display (default off)
@@ -41,6 +47,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Rebellions: don't report disruption failure unless event is important to player in some way
 * Some image+text elements that had a tooltip for the text now have it applied to the image as well
 * Add a continue/leave screen after confirming fleet request, to make it clearer and avoid accidental request stacking
+* Put victory intel in story tab instead of its own intel tab
 
 ### Text ###
 * Fix broken string in agent garrison estimate
@@ -48,6 +55,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Remove some bits of debug logging
 * Don't print credit loss text on buying governorship, if price is zero
 * Fix chance of using predefined alliance name (it claims to be 1 in config but was actually functionally hardcoded to 0.5)
+* Dead officer lists are sorted by date of death
 
 ### Bugfixes ###
 * Ground battles
@@ -63,6 +71,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Can be overriden with the `allowInvadeStoryCritical` setting
 * Fix the A-Team milestone not being awarded if any player officers are below max level
 * Civilian capitals don't count for the 'kill a capital' milestone
+* Fix player getting free industries due to queued NPC construction
+* Fix CreateAlliance console command not working on player faction
 
 ### Modding ###
 * Add a `noStartingContacts` setting to faction configs
