@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.3d (unreleased) ##
+## v0.10.3d (2021-11-20) ##
 ### Gameplay ###
 * Ground battles
     * Implement ground battles for NPC invasions
