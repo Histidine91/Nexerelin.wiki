@@ -26,6 +26,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Reduce and cap effect + heavy arms cargo of suppression fleets
     * Instigate rebellion action gets bonus chance of success in 'liberation' cases
         * Initial rebel strength mult for rebellions by market's original faction also applied (with smaller mult) when current faction is not original faction, and rebel faction is a third party
+    * Reduce total agent level required for information by 1 for each detail level
+        * Now sponsor faction is known at level 1, strength colors at level 2, strength values at level 4
 * Add a station construction mission for pirates and Remnants
 * Bounties no longer a priority mission for Remnant contact
 * Operatives' destroy commodity action stacks between multiple operatives
@@ -67,6 +69,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix Derelict Empire crash on startup due to heavy industry raiding anti-exploit
 * Fix Pather cell infiltrations from internal security mode not actually costing any credits
 * Remnant surplus ship offer won't pick non-recoverable ships (e.g. Timeless)
+* Alliance sharing of array/buoy effects also applies to player commissioned with an alliance member
 * Can't abandon story-critical markets (can cause missions to silently fail to generate)
     * Can be overriden with the `allowInvadeStoryCritical` setting
 * Fix the A-Team milestone not being awarded if any player officers are below max level
