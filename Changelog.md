@@ -1,6 +1,10 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.3f (2021-11-22) ##
+* Fix invasions not autoresolving if player is far away
+* Try to fix misleading invasion intel title if ground battle succeeds before invasion success notification is sent
+
 ## v0.10.3e (2021-11-21) ##
 * Fix hang on generating fleet for an invasion intel that was started in previous version
 
