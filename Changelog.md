@@ -1,6 +1,12 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.3g (2021-11-26) ##
+* Mining harassment fleets are 30% smaller when they're Remnants
+* Fix NPC ground units stealing player's marine XP when generated
+* Fix crash after purchasing governorship of a market with scheduled NPC construction
+* Fix a minor GUI issue with unofficered merc ships
+
 ## v0.10.3f (2021-11-22) ##
 * Fix invasions not autoresolving if player is far away
 * Try to fix misleading invasion intel title if ground battle succeeds before invasion success notification is sent
