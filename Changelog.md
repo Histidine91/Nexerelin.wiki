@@ -27,9 +27,8 @@ Update for Starsector 0.95.1a
 * Player can rename alliances they are a member of
 * Fix misleading title of invasion intel when troops have been unloaded but not yet won their ground battle
 * Fix typo in Omega surprise dialog
-* Tweak ally victory texts
 * Remove tutorial start bug warning (no longer needed)
-* Fix remaining cases of non-externalized strings
+* Tweak ally victory texts
 * Add a new tip
 
 ### Fixes
@@ -41,8 +40,9 @@ Update for Starsector 0.95.1a
 * Fix ordering of dead officer lists
 
 ### Modding
-* Colony expeditions don't go to THEME_UNSAFE systems, unless already inhabited
-* Industrial.Evolution's Salvage Yards don't count as heavy industry for a number of purposes; refactor related code
+* Colony expeditions don't go to `THEME_UNSAFE` systems, unless already inhabited
+* Industrial.Evolution's Salvage Yards don't count as heavy industry for a number of purposes
+* Fix remaining cases of non-externalized strings
 
 ## v0.10.3g (2021-11-26) ##
 * Mining harassment fleets are 30% smaller when they're Remnants
