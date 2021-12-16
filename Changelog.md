@@ -1,6 +1,49 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.3h (2021-12-16) ##
+Update for Starsector 0.95.1a
+
+### Gameplay
+* After player is targeted by an invasion or military raid, don't target player again for 60 days
+    * Disabled in Starfarer mode
+* Don't spawn post-invasion rebellions if conqueror is ally of original owner
+* Reduce strength of Omega special encounter fleet somewhat; don't spawn if player is too weak
+* Bonus XP from hiring an AIM mercenary company 25% -> 75%
+* More AIM merc companies can be shown at once, if the player has a lot of valid companies to hire
+* Story skip sets flag needed for new 0.95.1a secret quest
+* enableInvasions setting no longer affects player's direct invasions
+
+### GUI
+* Update some contact missions to use the map display feature
+* Faction directory allows showing preview map for specified market
+* When starting an invasion or going through the ceasefire popup dialog, open the correct intel item
+* Don't mark ground battle intel as important when it involves commissioning faction
+    * Only player-initiated battles are important now
+* Skip story option adds a fleet log intel with the Alpha Site's location
+* Bonus picker in own faction start has larger window
+
+### Text
+* Player can rename alliances they are a member of
+* Fix misleading title of invasion intel when troops have been unloaded but not yet won their ground battle
+* Fix typo in Omega surprise dialog
+* Tweak ally victory texts
+* Remove tutorial start bug warning (no longer needed)
+* Fix remaining cases of non-externalized strings
+* Add a new tip
+
+### Fixes
+* Fix requested invasion fleets not obeying marine count setting
+* Fix a crash when loading Nex into an existing save
+* Fix Remnant raids always failing due to having no crew space
+* Fix bug where AI could/would always move or deploy at least one ground unit per turn regardless of movement points
+* Prevent irregular behavior where player buys governorship from outside the ground battle intel GUI, then takes over planet through the intel GUI
+* Fix ordering of dead officer lists
+
+### Modding
+* Colony expeditions don't go to THEME_UNSAFE systems, unless already inhabited
+* Industrial.Evolution's Salvage Yards don't count as heavy industry for a number of purposes; refactor related code
+
 ## v0.10.3g (2021-11-26) ##
 * Mining harassment fleets are 30% smaller when they're Remnants
 * Fix NPC ground units stealing player's marine XP when generated
