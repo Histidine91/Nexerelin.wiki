@@ -1,7 +1,13 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.3h (2021-12-16) ##
+## v0.10.3i (2021-12-17) ##
+* Electronic Warfare ground battle ability's base cost 40 -> 30
+* Fleets currently in a space battle can't support ground battles
+* Agents give an estimate of ground battle unit drop costs
+* Fix ground battle allies using the player's abilities for them
+
+## v0.10.3h (2021-12-16, private beta only) ##
 Update for Starsector 0.95.1a
 
 ### Gameplay
