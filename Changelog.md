@@ -59,7 +59,6 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Remove TITAN option from military options dialog (handled by II)
 * Fix ground battle not promptly removing its ongoing stability penalty
 * Fix Ancyra not having comm directory officials
-* -- Fix inappropriate second comm hail with Pather encounter in build station mission
 * Fix post-tutorial faction change of Derinkuyu Mining Station
 * Fix multiple Remnant station build missions going to same system
 * Fix being able to mine with nearby hostile fleet; fix info option not showing if mining strength is zero
