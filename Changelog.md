@@ -1,6 +1,76 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.4 "Dissonance" (unreleased) ##
+### Controls ###
+* Special menu hotkey (on campaign map) changed from Z to X by default (fixes conflict with a devmode command)
+
+### Gameplay ###
+* Ground battle changes
+    * Add "Ignis Pluvia" ground battle ability (requires an II Olympus)
+    * Garrison health reset on a successful non-player invasion now based on surviving attacker units
+    * Ground battle rebels now have the attack and defense bonuses of 25% marine XP (was 0% and 50%) 
+	    * Also divided into 40% smaller units
+	* Ground battle defender can use EW ability if admin has EW or Hypercognition skills
+	* AI tweaks/fixes
+	* Don't allow looting when player fleet is not nearby or industry no longer exists
+	* New ground battle settings for players who want battles to last longer
+	    * `groundBattleDamageMult` in `exerelin_config.json`, `nex_gbTurnDaysPlayer` and `nex_gbTurnDaysNPC` in settings.json
+* Add player version of the special task group
+    * Talk to a military-capable base official to assemble the group by giving it ships and officers (does not require crew, supplies or fuel)
+	* Requires a commanding officer, who can be (re)trained in 2-3 fleetwide skills with 1 SP
+	* Monthly upkeep cost based on officers, skeleton crew and estimated supply/fuel usage
+	* If ships are lost in battles, can be respawned for a fee
+	* Can be disbanded, returning assets to player fleet
+* New game creation
+    * Add "flatten" option (in addition to "random") for starting faction relationships
+	* Add option for own faction start to create homeworld in a core system, outside the core, or either
+	* Add a gate to Prism Freeport's system
+* Alliances can be merged (through alliance menu, or by spontaneous NPC action)
+    * All members of the "giving" alliance must be able to join the "receiving" one
+* Allies will vote yes on a war vote if they're already hostile to target
+* Add two new Remnant story missions
+* Losing a mining fleet can cause commodity shortages for the host market
+* Starting contact on new game is always military/underworld rather than sometimes being trade
+* Add unique colony skills for certain faction leaders
+* Rework player fleet strength estimation used in some places
+* Ceasefire prompt decision time now 5-7 days (was 14-21)
+* Operative procure ship action: base XP 500 -> 750
+* Add chance of creating a conquest mission following a failed NPC invasion
+* Respawn invasions have 1.4 times the base marine count
+* NPC factions unset hazard pay when taking over a colony, unless it was founded after game start
+* Derelict Empire: Factions start with invasion meter 80% charged
+* Use vanilla 0.95.1a calculation for raid stability effects, instead of Nex custom one introduced in 0.95
+
+### Graphics ###
+* New portrait for Midnight Dissonant, created with Coherent Watermelon
+
+### GUI ###
+* Add a Scoreboard intel item to show which factions are closest to victory
+* Ground battle: Skip deployment confirm prompt when using quick move
+* Ground battle tutorial: Go to intel screen directly after convo
+* Widen name column in faction directory so "Port Tse Franchise Station" isn't wrapped
+
+### Fixes ###
+* Fix a crash with post-Ziggurat encounters in random sector
+* Fix null error when using faction directory while running Legacy of Arkgnesis mod
+* Fix heavy industry anti-raid exploit causing any special items on the HI to vanish
+* Fix own faction start setup picker not taking into account screen scaling
+* Remove TITAN option from military options dialog (handled by II)
+* Fix ground battle not promptly removing its ongoing stability penalty
+* Fix Ancyra not having comm directory officials
+* -- Fix inappropriate second comm hail with Pather encounter in build station mission
+* Fix post-tutorial faction change of Derinkuyu Mining Station
+* Fix multiple Remnant station build missions going to same system
+* Fix being able to mine with nearby hostile fleet; fix info option not showing if mining strength is zero
+
+### Modding ###
+* Alliances can have permanent members
+* Update Prism's HVB check to use MagicBounties instead of Bounties Expanded
+* Make sure some mission fleets don't get cleaned up by ClearCommands
+* AIM merc FleetMemberAPIs have an identifying buff (`nex_mercBuff`)
+* Fix non-externalized strings in NexUtilsMarket.pickEntityDestination
+
 ## v0.10.3i (2021-12-17) ##
 * Electronic Warfare ground battle ability's base cost 40 -> 30
 * Fleets currently in a space battle can't support ground battles
