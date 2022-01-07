@@ -10,29 +10,33 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Add "Ignis Pluvia" ground battle ability (requires an II Olympus)
     * Garrison health reset on a successful non-player invasion now based on surviving attacker units
     * Ground battle rebels now have the attack and defense bonuses of 25% marine XP (was 0% and 50%) 
-	    * Also divided into 40% smaller units
-	* Ground battle defender can use EW ability if admin has EW or Hypercognition skills
-	* AI tweaks/fixes
-	* Don't allow looting when player fleet is not nearby or industry no longer exists
-	* New ground battle settings for players who want battles to last longer
-	    * `groundBattleDamageMult` in `exerelin_config.json`, `nex_gbTurnDaysPlayer` and `nex_gbTurnDaysNPC` in settings.json
+        * Also divided into 40% smaller units
+    * Ground battle defender can use EW ability if admin has EW or Hypercognition skills
+    * AI tweaks/fixes
+    * Don't allow looting when player fleet is not nearby or industry no longer exists
+    * New ground battle settings for players who want battles to last longer
+        * `groundBattleDamageMult` in `exerelin_config.json`, `nex_gbTurnDaysPlayer` and `nex_gbTurnDaysNPC` in settings.json
 * Add player version of the special task group
     * Talk to a military-capable base official to assemble the group by giving it ships and officers (does not require crew, supplies or fuel)
-	* Requires a commanding officer, who can be (re)trained in 2-3 fleetwide skills with 1 SP
-	* Monthly upkeep cost based on officers, skeleton crew and estimated supply/fuel usage
-	* If ships are lost in battles, can be respawned for a fee
-	* Can be disbanded, returning assets to player fleet
+    * Requires a commanding officer, who can be (re)trained in 2-3 fleetwide skills with 1 SP
+    * Monthly upkeep cost based on officers, skeleton crew and estimated supply/fuel usage
+    * If ships are lost in battles, can be respawned for a fee
+    * Can be disbanded, returning assets to player fleet
 * New game creation
     * Add "flatten" option (in addition to "random") for starting faction relationships
-	* Add option for own faction start to create homeworld in a core system, outside the core, or either
-	* Add a gate to Prism Freeport's system
+    * Add option for own faction start to create homeworld in a core system, outside the core, or either
+    * Add a gate to Prism Freeport's system
 * Alliances can be merged (through alliance menu, or by spontaneous NPC action)
     * All members of the "giving" alliance must be able to join the "receiving" one
 * Allies will vote yes on a war vote if they're already hostile to target
 * Add two new Remnant story missions
-* Losing a mining fleet can cause commodity shortages for the host market
+* Nex no longer doubles weapon count in stores from vanilla (can be changed back in `exerelin_config.json`)
+* Increase bonus admin availability
+    * Previous thresholds: 10, 25, 50, 80, 120, 200, 300
+    * New thresholds: 10, 25, 40, 60, 80, 100, 125, 160, 200, 250, 300
 * Starting contact on new game is always military/underworld rather than sometimes being trade
 * Add unique colony skills for certain faction leaders
+* Losing a mining fleet can cause commodity shortages for the host market
 * Rework player fleet strength estimation used in some places
 * Ceasefire prompt decision time now 5-7 days (was 14-21)
 * Operative procure ship action: base XP 500 -> 750
@@ -374,7 +378,7 @@ Update for Starsector 0.95.1a
 * Hireable mercenary companies can be recruited through certain parties on comm boards
 * Response fleets will appear when player takes military action against a market
     * Requires a Patrol HQ, Military Base or High Command to spawn (higher level structure spawns larger fleet)
-	* Fleets only spawn against player (not NPCs), and will not appear outside of the military options dialog menu (how this may be cheesed is left as an exercise for the reader)
+    * Fleets only spawn against player (not NPCs), and will not appear outside of the military options dialog menu (how this may be cheesed is left as an exercise for the reader)
 * Successful invasions cause an additional 2 recent unrest if defending faction was the market's original owner
 * Can't stabilize market for some time after successful invasion (number of weeks depending on market size)
     * Can be modified in `settings.json`
