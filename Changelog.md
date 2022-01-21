@@ -14,6 +14,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Ground battle defender can use EW ability if admin has EW or Hypercognition skills
     * AI tweaks/fixes
     * Don't allow looting when player fleet is not nearby or industry no longer exists
+    * Set market "local interest" lockout if player joins ongoing ground battle as attacker
+    * Ground battle attacker AI withdraws if nothing happens for 6 turns
     * New ground battle settings for players who want battles to last longer
         * `groundBattleDamageMult` in `exerelin_config.json`, `nex_gbTurnDaysPlayer` and `nex_gbTurnDaysNPC` in settings.json
 * Add player version of the special task group
@@ -26,25 +28,38 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Add "flatten" option (in addition to "random") for starting faction relationships
     * Add option for own faction start to create homeworld in a core system, outside the core, or either
     * Add a gate to Prism Freeport's system
-* Alliances can be merged (through alliance menu, or by spontaneous NPC action)
-    * All members of the "giving" alliance must be able to join the "receiving" one
-* Allies will vote yes on a war vote if they're already hostile to target
+    * Random sector: Try harder to concentrate factions in systems where they already have a presence
+    * Seed more abandoned stations in random sector (at least 2; 3 if enough markets are present)
+    * Avoid large swings in random faction weights in random sector
+* Hypershunt surprise encounter improvements
+    * Can be bought off with a beta or alpha core (alpha gives 10 Remnant rep)
+    * Tweak pursuit behavior
+    * Entire thing can be disabled in settings.json
+* Alliance improvements
+    * Alliances can be merged (through alliance menu, or by spontaneous NPC action)
+        * All members of the "giving" alliance must be able to join the "receiving" one
+    * Allies will vote yes on a war vote if they're already hostile to target
+    * Alliance votes can modify disposition towards other factions
 * Add two new Remnant story missions
+* Lower max marine count to prefer target planet in Remnant mission 1
 * Nex no longer doubles weapon count in stores from vanilla (can be changed back in `exerelin_config.json`)
 * Increase bonus admin availability
     * Previous thresholds: 10, 25, 50, 80, 120, 200, 300
     * New thresholds: 10, 25, 40, 60, 80, 100, 125, 160, 200, 250, 300
-* Starting contact on new game is always military/underworld rather than sometimes being trade
+* Make mining harassment fleets more/less frequent depending on current system's markets
+* Starting contact on new game is always military/underworld, unless starting fleet is a trade fleet
 * Add unique colony skills for certain faction leaders
-* Losing a mining fleet can cause commodity shortages for the host market
 * Rework player fleet strength estimation used in some places
 * Ceasefire prompt decision time now 5-7 days (was 14-21)
 * Operative procure ship action: base XP 500 -> 750
 * Add chance of creating a conquest mission following a failed NPC invasion
+* Rebellion suppression fleets can't spawn from markets already having their own rebellions
 * Respawn invasions have 1.4 times the base marine count
 * NPC factions unset hazard pay when taking over a colony, unless it was founded after game start
 * Derelict Empire: Factions start with invasion meter 80% charged
 * Use vanilla 0.95.1a calculation for raid stability effects, instead of Nex custom one introduced in 0.95
+* Losing a mining fleet can cause commodity shortages for the host market
+* Set the "gave Daud the Yaribay contact" flag when skipping story
 
 ### Graphics ###
 * New portrait for Midnight Dissonant, created with Coherent Watermelon
@@ -55,6 +70,9 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Ground battle tutorial: Go to intel screen directly after convo
 * Widen name column in faction directory so "Port Tse Franchise Station" isn't wrapped
 
+### Text ###
+* Ground battle help explains movement points
+
 ### Fixes ###
 * Fix a crash with post-Ziggurat encounters in random sector
 * Fix null error when using faction directory while running Legacy of Arkgnesis mod
@@ -62,17 +80,29 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix own faction start setup picker not taking into account screen scaling
 * Remove TITAN option from military options dialog (handled by II)
 * Fix ground battle not promptly removing its ongoing stability penalty
+* Player officers on new game no longer have random personalities
 * Fix Ancyra not having comm directory officials
 * Fix post-tutorial faction change of Derinkuyu Mining Station
 * Fix multiple Remnant station build missions going to same system
 * Fix being able to mine with nearby hostile fleet; fix info option not showing if mining strength is zero
+* Fix Militia Power UNGP rule not applying to ships properly
+* Safety for ground battle AI ability use
+* Increment faction respawn count only on launching invasion, not on getting back in the game
+* Fix Stalwart/Weak-Willed faction traits being applied improperly
+* Maybe fix a minor memory leak involving player marine XP in ground battles
+* Don't spawn Return the Data Core mission in random sector
 
 ### Modding ###
 * Alliances can have permanent members
+* Add "Forever War" diplomacy trait, removes war weariness gains
+    * Used by Luddic Path
+* Add $nex_npc_no_invade memory key to prevent NPCs from targeting a market for invasions
+* AIM merc companies can now have their own ship name prefix, and can have their upfront fee modified by fleet value
+* AIM merc FleetMemberAPIs have an identifying buff (`nex_mercBuff`)
 * Update Prism's HVB check to use MagicBounties instead of Bounties Expanded
 * Make sure some mission fleets don't get cleaned up by ClearCommands
-* AIM merc FleetMemberAPIs have an identifying buff (`nex_mercBuff`)
 * Fix non-externalized strings in NexUtilsMarket.pickEntityDestination
+* Don't hard crash if random sector bonus items lack generators, just write a warning to log
 
 ## v0.10.3i (2021-12-17) ##
 * Electronic Warfare ground battle ability's base cost 40 -> 30
