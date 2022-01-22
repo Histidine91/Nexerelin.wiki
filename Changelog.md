@@ -87,6 +87,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix being able to mine with nearby hostile fleet; fix info option not showing if mining strength is zero
 * Fix Militia Power UNGP rule not applying to ships properly
 * Safety for ground battle AI ability use
+* Fix rep multiplier for returning freshly captured markets while commissioned
 * Increment faction respawn count only on launching invasion, not on getting back in the game
 * Fix Stalwart/Weak-Willed faction traits being applied improperly
 * Maybe fix a minor memory leak involving player marine XP in ground battles
