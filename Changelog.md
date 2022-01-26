@@ -72,6 +72,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 ### GUI ###
 * Add a Scoreboard intel item to show which factions are closest to victory
 * Ground battle: Skip deployment confirm prompt when using quick move
+* Procure ship action: destination can be set for queued actions; tweak button layout
 * Ground battle tutorial: Go to intel screen directly after convo
 * Widen name column in faction directory so "Port Tse Franchise Station" isn't wrapped
 
