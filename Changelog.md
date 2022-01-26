@@ -27,9 +27,13 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * New game creation
     * Add "flatten" option (in addition to "random") for starting faction relationships
     * Add option for own faction start to create homeworld in a core system, outside the core, or either
+    * Player homeworld doesn't normally have heavy industry, unless the bonus item is used
     * Add a gate to Prism Freeport's system
-    * Random sector: Try harder to concentrate factions in systems where they already have a presence
-    * Seed more abandoned stations in random sector (at least 2; 3 if enough markets are present)
+    * Starting officers are all level 1 (instead of e.g. 3-2-1) and mentored
+    * Random sector improvements
+        * Try harder to concentrate factions in systems where they already have a presence
+        * Put gamma cores on high commands, if the faction traits allow it
+        * Seed more abandoned stations (at least 2; 3 if enough markets are present)
     * Avoid large swings in random faction weights in random sector
 * Hypershunt surprise encounter improvements
     * Can be bought off with a beta or alpha core (alpha gives 10 Remnant rep)
@@ -55,6 +59,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add chance of creating a conquest mission following a failed NPC invasion
 * Rebellion suppression fleets can't spawn from markets already having their own rebellions
 * Respawn invasions have 1.4 times the base marine count
+* Sindrian Diktat can send colony expeditions sometimes
 * NPC factions unset hazard pay when taking over a colony, unless it was founded after game start
 * Derelict Empire: Factions start with invasion meter 80% charged
 * Use vanilla 0.95.1a calculation for raid stability effects, instead of Nex custom one introduced in 0.95
@@ -72,6 +77,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ### Text ###
 * Ground battle help explains movement points
+* Ground battle tutorial dialog explains what it's a tutorial of
+* Minor fixes
 
 ### Fixes ###
 * Fix a crash with post-Ziggurat encounters in random sector
@@ -91,6 +98,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Increment faction respawn count only on launching invasion, not on getting back in the game
 * Fix Stalwart/Weak-Willed faction traits being applied improperly
 * Maybe fix a minor memory leak involving player marine XP in ground battles
+* Fix station insta-construction in build station missions
 * Don't spawn Return the Data Core mission in random sector
 
 ### Modding ###
