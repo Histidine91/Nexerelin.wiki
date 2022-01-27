@@ -15,6 +15,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * AI tweaks/fixes
     * Don't allow looting when player fleet is not nearby or industry no longer exists
     * Set market "local interest" lockout if player joins ongoing ground battle as attacker
+    * Set and display rules on when industry items can/can't be looted during ground battles
     * Ground battle attacker AI withdraws if nothing happens for 6 turns
     * New ground battle settings for players who want battles to last longer
         * `groundBattleDamageMult` in `exerelin_config.json`, `nex_gbTurnDaysPlayer` and `nex_gbTurnDaysNPC` in settings.json
@@ -59,6 +60,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add chance of creating a conquest mission following a failed NPC invasion
 * Rebellion suppression fleets can't spawn from markets already having their own rebellions
 * Respawn invasions have 1.4 times the base marine count
+* Don't generate conquest missions on behalf of factions that can't invade
 * Sindrian Diktat can send colony expeditions sometimes
 * NPC factions unset hazard pay when taking over a colony, unless it was founded after game start
 * Derelict Empire: Factions start with invasion meter 80% charged
@@ -88,6 +90,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix own faction start setup picker not taking into account screen scaling
 * Remove TITAN option from military options dialog (handled by II)
 * Fix ground battle not promptly removing its ongoing stability penalty
+* Fix ground battle abilities not being blocked by active station
 * Player officers on new game no longer have random personalities
 * Fix Ancyra not having comm directory officials
 * Fix post-tutorial faction change of Derinkuyu Mining Station
