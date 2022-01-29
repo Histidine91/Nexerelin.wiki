@@ -13,7 +13,6 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
         * Also divided into 40% smaller units
     * Ground battle defender can use EW ability if admin has EW or Hypercognition skills
     * AI tweaks/fixes
-    * Don't allow looting when player fleet is not nearby or industry no longer exists
     * Set market "local interest" lockout if player joins ongoing ground battle as attacker
     * Set and display rules on when industry items can/can't be looted during ground battles
     * Ground battle attacker AI withdraws if nothing happens for 6 turns
@@ -109,7 +108,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Alliances can have permanent members
 * Add "Forever War" diplomacy trait, removes war weariness gains
     * Used by Luddic Path
-* Add $nex_npc_no_invade memory key to prevent NPCs from targeting a market for invasions
+* Add `$nex_npc_no_invade` memory key to prevent NPCs from targeting a market for invasions
 * AIM merc companies can now have their own ship name prefix, and can have their upfront fee modified by fleet value
 * AIM merc FleetMemberAPIs have an identifying buff (`nex_mercBuff`)
 * Update Prism's HVB check to use MagicBounties instead of Bounties Expanded
