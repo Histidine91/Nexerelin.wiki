@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.4b (unreleased) ##
+## v0.10.4b (2022-01-30) ##
 * Fix crash when NPCs attempt to merge alliances
 * Fix stack overflow on saving after battle in Remnant mission 2
 * Fix Remnant brawl mission preferring damaged stations instead of the opposite; increase merc fleet size
