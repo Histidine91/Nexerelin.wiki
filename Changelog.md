@@ -1,6 +1,35 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.4c (unreleased) ##
+* Option (default on) to replace long-pursuit vengeance fleets with an unannounced ambush encounter like vanilla missions
+* UNGP rule updates for new version 
+    * Militia Power counts ships with CIVILIAN hint as civilian
+* Remnant mission improvements
+    * Fragments: Fix mission breaking if player decides to run but then defeats attack fleet anyway
+    * Showdown: Remove Hyperwarp mod ability from straggler fleet if present
+    * Showdown: Merc fleets slightly smaller; get reset to independent faction shortly after mission ends (so they don't get attacked when they return to their origin)
+* Improvements to respawning dead ships in player special task group 
+    * Revive cost mult 0.5 -> 0.25 (so it's not wildly more expensive then taking back the ships and fixing them yourself)
+    * Increase max range to nearby planet a bit
+* Governorship purchase has a 20% discount on industry value (can be modified in settings.json)
+* Adjust Omega special encounter strength to account for new player strength calculation; alter behavior
+* Commissioning faction can use player nav buoy and sensor array
+
+### Fixes ###
+* Player special task group fixes
+    * Disbanding no longer requires the current market to be a player market
+    * Fix ship losses in the last combat round (the one that kills the fleet) not being recoverable
+    * Fix dead ships recovered on disband vanishing if not immediately repaired
+    * Fix being able to assign merc officers to player special task groups by transferring their ship
+    * Fix a CTD from assigning a shipless officer as commander of player special task group
+    * Clarify intel display for dead player special task groups
+* Ground battle map should work properly on markets that previously had too many industries
+* Fix AIM merc fleetFeeMult being rounded to nearest integer
+* Fix tips referencing outdated hotkey for menu button
+* Remove confusing "[reputation check]" text in ground battle tutorial
+* Fix some dialog visual panel issues
+
 ## v0.10.4b (2022-01-30) ##
 * Fix crash when NPCs attempt to merge alliances
 * Fix stack overflow on saving after battle in Remnant mission 2
