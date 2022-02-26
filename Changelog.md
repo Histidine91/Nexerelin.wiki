@@ -6,7 +6,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * UNGP rule updates for new version 
     * Militia Power counts ships with CIVILIAN hint as civilian
 * Remnant mission improvements
-    * Captive Cores: make mission stage update immediately on obtaining cores, instead of requiring a brief wait
+    * Captive Cores: Make mission stage update immediately on obtaining cores, instead of requiring a brief wait
     * Fragments: Fix mission breaking if player decides to run but then defeats attack fleet anyway
     * Showdown: Remove Hyperwarp mod ability from straggler fleet if present
     * Showdown: Merc fleets slightly smaller; get reset to independent faction shortly after mission ends (so they don't get attacked when they return to their origin)
@@ -21,13 +21,13 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ### Fixes ###
 * Player special task group fixes
-    * Fix a CTD from assigning a shipless officer as commander of player special task group
+    * Fix a CTD from assigning a shipless officer as commander of task group
     * Disbanding no longer requires the current market to be a player market
     * Fix ship losses in the last combat round (the one that kills the fleet) not being recoverable
     * Fix dead ships recovered on disband vanishing if not immediately repaired
-    * Fix being able to assign merc officers to player special task groups by transferring their ship
-    * Player special task group can't receive commands while in a battle for now (causes dialog errors)
-    * Clarify intel display for dead player special task groups
+    * Fix being able to assign merc officers to task groups by transferring their ship
+    * Task group can't receive commands while in a battle for now (causes dialog errors)
+    * Clarify intel display for dead groups
 * Ground battle map should work properly on markets that previously had too many industries
 * Fix possible case of mining fleet loss applying output reduction multiple times
 * Fix AIM merc fleetFeeMult being rounded to nearest integer
