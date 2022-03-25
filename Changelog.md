@@ -1,6 +1,45 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.4d (unreleased) ##
+### Gameplay ###
+* Sat bombing can lead to permanent loss of maximum reputation with other factions (and provoke retaliation)
+    * Lowers max rep relevant factions by 24 points (effect doubled for actual victim)
+    * Does not apply in situations where Nexerelin reduces the sat bomb rep penalty
+    * Relationship cap currently only applies directly to player, not any commissioning faction
+    * Can be modified in exerelin_config.json
+* Prism no longer sells boss ships by default, recover what you want to use
+* Partly revert unintentional super buff to hypershunt encounter
+* 'Don't ceasefire with ongoing invasion attempts' logic extends to allies as well
+* Special task group's ship revive cost is computed from the cost of supplies to repair and recover
+* Commodity deficits reduce ground defense effectiveness during ground battle drops
+* Agent bar event slightly more common
+* Galatia Academy spawns in random sector, with random missions from Sebestyen
+* Add exerelin_config setting to disable (non-story) victory conditions
+* Conquest missions on invasion fail streak will no longer be issued by allies of the failing faction, only the faction itself
+
+### Fixes ###
+* Fix Militia Power (UNGP rule) penalty calculation being broken
+* Fix new vengeance fleets not having all the buffs they should
+* Remnant mission 1 can spawn even if Prism Freeport is no longer under independents
+* Fix identity of unknown faction in operative actions being leaked through intel faction tab
+* Remnant mission 'Showdown' is automatically completed if battle stage is not resolved within 60 days of starting (normal route only)
+
+### Modding ###
+* Implement Predatory faction trait
+    * Can opportunistically declare war on other factions even at Welcoming relations (Suspicious for player) and disregarding disposition limit
+* Player starting fleet type saved to player memory
+* Submarkets can be set to not change faction on capture by modifing the relevant static least in SectorManager
+    * Currently applies to Roider Union market
+
+### Misc ###
+* Stronger ground invaders in ground battle tutorial (defenders probably won't autowin)
+* Remove most of the added player faction flags
+* Mercenary company contract time can be changed in settings.json
+* Add settings.json option to set default for 'skip story' option
+* Fix captured planet descs entry for Jangala's station
+* Bunch of text adjustments
+
 ## v0.10.4c (2022-02-26) ##
 * Option (default on) to replace long-pursuit vengeance fleets with an unannounced ambush encounter like vanilla missions
 * UNGP rule updates for new version 
