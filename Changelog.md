@@ -7,7 +7,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Lowers max rep relevant factions by 24 points (effect doubled for actual victim)
     * Does not apply in situations where Nexerelin reduces the sat bomb rep penalty
     * Relationship cap currently only applies directly to player, not any commissioning faction
-    * Can be modified in exerelin_config.json
+    * Amount can be modified in exerelin_config.json
 * Prism no longer sells boss ships by default, recover what you want to use
 * Partly revert unintentional super buff to hypershunt encounter
 * 'Don't ceasefire with ongoing invasion attempts' logic extends to allies as well
@@ -18,16 +18,24 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add exerelin_config setting to disable (non-story) victory conditions
 * Conquest missions on invasion fail streak will no longer be issued by allies of the failing faction, only the faction itself
 
+### GUI ###
+* Conquest missions mark their target as important
+
 ### Fixes ###
+* Fix unique faction leader skills breaking some ground defense modifiers for unrelated markets
 * Fix Militia Power (UNGP rule) penalty calculation being broken
 * Fix new vengeance fleets not having all the buffs they should
 * Remnant mission 1 can spawn even if Prism Freeport is no longer under independents
 * Fix identity of unknown faction in operative actions being leaked through intel faction tab
 * Remnant mission 'Showdown' is automatically completed if battle stage is not resolved within 60 days of starting (normal route only)
+* Fix alliance votes taking place when player changes hostile state with a no-relationship-sync faction
+* Fix crash if trying to assign no ship to a special task group officer
 
 ### Modding ###
 * Implement Predatory faction trait
     * Can opportunistically declare war on other factions even at Welcoming relations (Suspicious for player) and disregarding disposition limit
+* Faction alignments: 'hierarchial' -> 'hierarchical' (correct spelling)
+    * Old incorrect spelling also works for reverse compatibility reasons
 * Player starting fleet type saved to player memory
 * Submarkets can be set to not change faction on capture by modifing the relevant static least in SectorManager
     * Currently applies to Roider Union market
