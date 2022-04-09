@@ -38,7 +38,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Faction alignments: 'hierarchial' -> 'hierarchical' (correct spelling)
     * Old incorrect spelling also works for reverse compatibility reasons
 * Player starting fleet type saved to player memory
-* Submarkets can be set to not change faction on capture by modifing the relevant static least in SectorManager
+* Submarkets can be set to not change faction on capture by modifing the relevant static list in SectorManager
     * Currently applies to Roider Union market
 
 ### Misc ###
