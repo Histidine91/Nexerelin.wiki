@@ -1,10 +1,10 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.4d (unreleased) ##
+## v0.10.4d (2022-04-09) ##
 ### Gameplay ###
 * Sat bombing can lead to permanent loss of maximum reputation with other factions (and provoke retaliation)
-    * Lowers max rep relevant factions by 24 points (effect doubled for actual victim)
+    * Lowers max rep with relevant factions by 24 points (effect doubled for actual victim)
     * Does not apply in situations where Nexerelin reduces the sat bomb rep penalty
     * Relationship cap currently only applies directly to player, not any commissioning faction
     * Amount can be modified in exerelin_config.json
@@ -19,15 +19,16 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Conquest missions on invasion fail streak will no longer be issued by allies of the failing faction, only the faction itself
 
 ### GUI ###
+* Add a "time to next turn" bar to ground battle intel screen
 * Conquest missions mark their target as important
 
 ### Fixes ###
 * Fix unique faction leader skills breaking some ground defense modifiers for unrelated markets
 * Fix Militia Power (UNGP rule) penalty calculation being broken
 * Fix new vengeance fleets not having all the buffs they should
-* Remnant mission 1 can spawn even if Prism Freeport is no longer under independents
 * Fix identity of unknown faction in operative actions being leaked through intel faction tab
-* Remnant mission 'Showdown' is automatically completed if battle stage is not resolved within 60 days of starting (normal route only)
+* Remnant mission 1 can spawn even if Prism Freeport is no longer under independents
+* Remnant mission 'Showdown' is automatically completed if battle stage is not resolved within 45 days of starting (non-betrayal route only)
 * Fix alliance votes taking place when player changes hostile state with a no-relationship-sync faction
 * Fix crash if trying to assign no ship to a special task group officer
 
@@ -43,6 +44,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 ### Misc ###
 * Stronger ground invaders in ground battle tutorial (defenders probably won't autowin)
 * Remove most of the added player faction flags
+* Add cargo sounds for High Value Prisoners
 * Mercenary company contract time can be changed in settings.json
 * Add settings.json option to set default for 'skip story' option
 * Fix captured planet descs entry for Jangala's station
