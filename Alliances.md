@@ -11,9 +11,7 @@ This page explains how **alliances** work in Nexerelin.
 * Each alliance has an alignment: Corporate, Technocratic, Militarist, Diplomatic or Ideological.
 * Each faction can have one or more alignments (values can be negative).
 * To form a new alliance, both candidate members must be at least friendly and have at least one of their alignments sum up to >=1 point.
-    * Alignment is not checked for player-formed alliances.
 * To join an existing alliance, candidate must average at least Welcoming with all current members, not be hostile to any of them, and candidate's value for the alliance’s alignment must be >=0.
-    * For player inviting someone to an alliance, only the relations between player and the faction are considered (this will be changed in version 0.9.7).
 * Alignment effects can be disabled in `exerelin_config.json`.
 * To remain in an alliance, a member must average at least Welcoming with all other members, and not hostile to any of them.
 * Every ~30 days, for an NPC faction not in an alliance:
