@@ -245,7 +245,7 @@ Tags that control the special task groups.
 * String (default `exerelin.campaign.intel.specialforces.namer.CommanderNamer`)
 * Can define a custom Java class to generate the name of the task group.
 
-### specialForcesFlagshipVariants###
+### specialForcesFlagshipVariants ###
 * Array (default null)
 * Specify variants here to enforce their use as flagships for a special task group.
 
@@ -263,7 +263,7 @@ The use of the name values is best illustrated by the following example for Ludd
 
 ### vengeanceFleetNames ###
 * Array (default empty)
-* Should have same length as vengeanceLevelNames.
+* Should have same length as vengeanceLevelNames
 
 ### vengeanceFleetNamesSingle ###
 * Array (default empty)
