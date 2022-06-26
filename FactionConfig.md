@@ -3,21 +3,33 @@ This page documents the various faction config tags.
 ## General tags ##
 ### corvusCompatible ###
 * Boolean (default false)
-* Prints a warning message if faction is not marked as compatible with Corvus mode (does not affect behavior)
+* Prints a warning message if faction is not marked as compatible with non-random sector (does not affect behavior)
 
-## freeStart ##
+### difficultyString ###
+* String (default "")
+* Used in new game dialog; you can write "hard" or "easy" here, for instance
+
+### enabledByDefault ###
+* Boolean (default true)
+* Set to false to make this faction disabled by default in random sector (no effect in non-random sector)
+
+### freeStart ###
 * Boolean (default false)
 * If true, doesn't spawn markets in random sector mode
 
-## playableFaction ##
+### ngcTooltip ###
+* String (default null)
+* Use to display a tooltip for your faction in new game dialog).
+
+### playableFaction ###
 * Boolean (default true) 
 * Set to false if faction is not playable (e.g. independents). Faction will not be checked for victory.
 
-## startingFaction ##
+### startingFaction ###
 * Boolean (default `playableFaction`)
 * Is this faction selectable in a new game?
 
-## spawnAsFactionId ##
+### spawnAsFactionId ###
 * String
 * If specified, transfer from the config's faction to faction `spawnAsFactionId` after new game commences
     * Example use case: Start as Lion's Guard and get LG ships, be assigned to Sindrian Diktat to actually play the game with
@@ -28,7 +40,7 @@ This page documents the various faction config tags.
 
 ### startRelationships ###
 * Object (default {})
-* Specify a table of other factions and their starting relationships with the config faction (ranges from -1 to 1). Overriden by the random starting relationships option.
+* Specify a table of other factions and their starting relationships with the config faction (ranges from -1 to 1). Overriden by the random starting relationships option. Only applied in non-random sector, except when `useConfigRelationshipsInNonRandomSector` is set.
 
 ### minRelationships ###
 ### maxRelationships ###
@@ -93,6 +105,10 @@ This page documents the various faction config tags.
 * Array (default [])
 * Start welcoming to this faction. *Deprecated, use `startRelationships` instead.*
 
+### useConfigRelationshipsInNonRandomSector ###
+* Boolean (default false)
+* Set to true to apply faction's starting relationships in non-random sector (normally a mod would apply this in code)
+
 ## Markets ##
 ### freeMarket ###
 * Boolean (default false)
@@ -142,9 +158,21 @@ This page documents the various faction config tags.
 * Float (default 1.0)
 
 ## Fleets and invasions ##
+### canInvade ###
+* Boolean (default true)
+* If false, invasions are replaced by raids
+
 ### factionIdForHqResponse ###
 * String
 * Currently only used for generating special forces fleets, see "Special forces" section
+
+### groundBattleSettings ###
+* Map (default null)
+* Used for miscellaneous ground battle configuration, normally you don't need to set this
+
+### invasionOnlyRetake ###
+* Boolean (default false)
+* If true, only invades to retake planets or stations lost to another faction
 
 ### invasionStrengthBonusAttack ###
 ### invasionStrengthBonusDefend ###
@@ -163,6 +191,10 @@ This page documents the various faction config tags.
 ### miningVariantsOrWings ###
 * Array (default empty)
 * List ship variants that will be present in mining fleets
+
+### raidsFromBases ###
+* Boolean (default false)
+* If true, will allow functionality like mod's Remnant raids
 
 ## Starting ships ##
 TBD
@@ -194,21 +226,51 @@ Available name tags are:
 
 ### noHomeworld ###
 * Boolean (default false)
-* If true, faction will not have a market with a Headquarters market condition (does not affect Corvus mode)
+* If true, faction will not receive a planet that has the "homeworld" features in random sector
 
 ## Special forces ##
-TBD
+Tags that control the special task groups.
+
 ### specialForcesMaxFleets ###
-### specialForcesCountMult ###
+* Integer (default 2)
+
 ### specialForcesPointMult ###
+* Float (default 1)
+* Multiplier for how quickly the faction generates spawning points for STGs.
+
 ### specialForcesSizeMult ###
+* Float (default 1)
+
 ### specialForcesNamerClass ###
+* String (default `exerelin.campaign.intel.specialforces.namer.CommanderNamer`)
+* Can define a custom Java class to generate the name of the task group.
+
+### specialForcesFlagshipVariants###
+* Array (default null)
+* Specify variants here to enforce their use as flagships for a special task group.
 
 ## Vengeance fleets ##
-TBD
+The use of the name values is best illustrated by the following example for Luddic Church:
+```json
+    "vengeanceLevelNames":["Excommunication", "Interdiction", "Jihad"],
+    "vengeanceFleetNames":["Evangelists", "Inquisition", "Crusade"],
+    "vengeanceFleetNamesSingle":["Evangelists", "an Inquisition", "a Crusade Fleet"],
+```
+
 ### vengeanceLevelNames ###
+* Array (default empty)
+* The length of this list determines how high the vengeance level can go. If list is not provided, max level defaults to 2.
+
 ### vengeanceFleetNames ###
+* Array (default empty)
+* Should have same length as vengeanceLevelNames.
+
 ### vengeanceFleetNamesSingle ###
+* Array (default empty)
+* Entries should be a singular form of the names in `vengeanceFleetNames`
+
+### vengeanceFleetSizeMult ###
+* Float (default 1)
 
 ## Miscellaneous ##
 ### customStations ###
@@ -221,12 +283,25 @@ TBD
 
 ### dropPrisoners ###
 * Boolean (default true)
-* If true, faction will not drop prisoners or lootable green crew after battle
+* If true, faction will not drop prisoners or lootable crew after battle
+
+### noMissionTarget ###
+* Boolean (default false)
+* Blocks the faction from being picked for various missions (e.g. those given by contacts)
+
+### noStartingContact ###
+* Boolean (default false)
+* If true, does not generate a contact for player when starting with this faction
 
 ### showIntelEvenIfDead ###
 * Boolean (default false)
 * If true, faction will not be removed from the intel screen when eliminated or absent
     * Use this for factions that have a presence in the campaign even when they have no markets (e.g. pirates)
+
+### stabilizeCommodities ###
+* Array (default null)
+* Set to specify which commodities the faction's officials want to receive as stabilization assistance
+     * Normally this is supplies and food for "good" or "neutral" factions, supplies and heavy armaments for "amoral" and "evil" factions
 	
 ### startSpecialItems ###
 * Array
@@ -235,7 +310,7 @@ TBD
     * The deepest array has 2 String elements: special item ID (e.g. `"midline_package"`) and data (usually empty string, but can specify the hull/wing/weapon/ ID of a specific item blueprint).
     * Multiple level 3 arrays can be stored in a level 2 array. One item from each level 2 array will be picked at start.
 
-### allowAgents ###
-### allowPrisoners ###
+### allowAgentActions ###
+### allowPrisonerActions ###
 * Boolean (default true)
 * If false, this faction cannot be targeted for agent/prisoner actions (including by the player).
