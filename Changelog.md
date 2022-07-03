@@ -7,6 +7,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Victory score: Alliance score no longer summed up; instead, individual members contribute half their own score to all allies
 * Special task group improvements and fixes
     * Fix fleets sometimes wandering off to do their own thing even in non-independent mode
+    * Fix maintenance costs not being charged
     * No longer capped at one fleet
     * Automated Ships skill no longer available to special task group commander (automated ships will always be usable anyway)
     * Player special task groups can also be created at commissioning faction markets, for now
