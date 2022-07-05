@@ -28,6 +28,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Aborting a travel action aborts the queued action as well (instead of letting it be done remotely)
     * Fix operative dismissal losing the cost of queued action
     * Try to make specialization of operatives in bars more random, less "sticky"
+* After ground battle, return marines and heavy arms to player cargo automatically if player fleet is close enough
 * Can turn in AI cores to Remnant contact
 * Player faction alignment can be set in (new) player faction's diplomacy profile
 * Remnant mission 2: Add an illustration in appropriate dialog; tweaks
