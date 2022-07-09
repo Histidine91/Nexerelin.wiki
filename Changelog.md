@@ -7,13 +7,12 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Victory score: Alliance score no longer summed up; instead, individual members contribute half their own score to all allies
 * Special task group improvements and fixes
     * Fix fleets sometimes wandering off to do their own thing even in non-independent mode
-    * Fix maintenance costs not being charged
+    * Fix upkeep costs not being charged
     * No longer capped at one fleet
     * Automated Ships skill no longer available to special task group commander (automated ships will always be usable anyway)
     * Player special task groups can also be created at commissioning faction markets, for now
     * Dead player special task groups can be respawned instead of disbanded (experimental)
     * Prevent issues when transferring Secrets of the Frontier's Sierra to a task group
-    * More messages for blocked revive
     * Attempt to debug variants sometimes being lost
 * Restore player relations on resigning commission 
     * Relations are saved on receiving commission
@@ -27,6 +26,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
         * Can be changed in settings.json if wanted
     * Aborting a travel action aborts the queued action as well (instead of letting it be done remotely)
     * Fix operative dismissal losing the cost of queued action
+    * Fix cell kill not targeting governed colonies; fix find pirate base using cell kill logic
     * Try to make specialization of operatives in bars more random, less "sticky"
 * After ground battle, return marines and heavy arms to player cargo automatically if player fleet is close enough
 * Can turn in AI cores to Remnant contact
@@ -48,6 +48,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Ground battle intel: add bullet point for time left to seize planet if desired
 * Ground battle log only shows messages from last 50 turns
 * Diplomacy profiles have toggle for displaying disposition towards others vs. others' disposition towards us
+* Insurance intel displays ships in 2 columns (potentially more with a sufficiently wide screen)
 
 ### Fixes
 * Compatibility with new MagicLib asteroid plugin
@@ -57,11 +58,14 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Rebellion condition: Don't remove if can't find event (can cause concurrent modification); add report when this happens
 * Don't check faction vengeance events for non-live factions
 * Fix UX and a potential crash in Remnant mission 1 failure path
+* Fix hypershunt discovery encounter being massively oversized with some mods
 * Planets that have been VIC virus bombed are rejected immediately as potential targets for colony expeditions
 * Block prisoner drops from automated ships even without specific faction config
 * Printing mining tools doesn't break completely on invalid variant
 * Fix At The Gates dialog (and potentially mission) appearing if player skips story and then interacts with Ziggurat
+* Fix admin sometimes not changing on market capture when it should
 * Fix vanilla bug where cheap commodity mission doesn't use its 'local' form
+* Workaround for vanilla bug where ally fleet commanders can be removed from their ships
 * Don't upsize NPC colonies if growth rate is non-positive (fixes potential tug-of-war with VIC virus bomb)
 * Fix false information in bluff option tooltip during build station mission
 
@@ -69,6 +73,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add faction and global settings to use faction relations from config in non-random sector (instead of those applied by script)
 * Alliance perma-members still leave if they die or the console command is used
 * Fix handling of preferred admin memory key
+* Faction alignments stored as MutableStats in memory
 * Adjust aquaculture generation logic in random sector
 
 ### Misc
