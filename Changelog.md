@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.5 "Sierra Nevada" (unreleased) ##
+## v0.10.5 "Sierra Nevada" (2022-07-17) ##
 ### Gameplay
 * Add counter-invasions vs. player ground battles
 * Victory score: Alliance score no longer summed up; instead, individual members contribute half their own score to all allies
@@ -75,6 +75,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix handling of preferred admin memory key
 * Faction alignments stored as MutableStats in memory
 * Adjust aquaculture generation logic in random sector
+* Random sector/own faction start procgen doesn't add colonies to planets with no-colonize memory flag
 
 ### Misc
 * Add an easter egg with Secrets of the Frontier's Sierra
