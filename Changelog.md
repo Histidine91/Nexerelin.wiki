@@ -2,7 +2,7 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ## v0.10.5 "Sierra Nevada" (2022-07-17) ##
-### Gameplay
+### Gameplay ###
 * Add counter-invasions vs. player ground battles
 * Victory score: Alliance score no longer summed up; instead, individual members contribute half their own score to all allies
 * Special task group improvements and fixes
@@ -44,13 +44,13 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * No-peace-while-ongoing-invasion applies to Hegemony inspections as well
 * Enemy fleet in ground battle tutorial somewhat smaller
 
-### GUI
+### GUI ###
 * Ground battle intel: add bullet point for time left to seize planet if desired
 * Ground battle log only shows messages from last 50 turns
 * Diplomacy profiles have toggle for displaying disposition towards others vs. others' disposition towards us
 * Insurance intel displays ships in 2 columns (potentially more with a sufficiently wide screen)
 
-### Fixes
+### Fixes ###
 * Compatibility with new MagicLib asteroid plugin
 * Fix fleets with Follow Me not joining battles when they should
 * New game faction picker groups now dynamically handled, no longer break if more than 10 groups
@@ -69,7 +69,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Don't upsize NPC colonies if growth rate is non-positive (fixes potential tug-of-war with VIC virus bomb)
 * Fix false information in bluff option tooltip during build station mission
 
-### Modding
+### Modding ###
 * Add faction and global settings to use faction relations from config in non-random sector (instead of those applied by script)
 * Alliance perma-members still leave if they die or the console command is used
 * Fix handling of preferred admin memory key
@@ -77,7 +77,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Adjust aquaculture generation logic in random sector
 * Random sector/own faction start procgen doesn't add colonies to planets with no-colonize memory flag
 
-### Misc
+### Misc ###
 * Add an easter egg with Secrets of the Frontier's Sierra
 
 ## v0.10.4d (2022-04-09) ##
