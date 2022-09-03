@@ -1,6 +1,38 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.5b (unreleased) ##
+### Gameplay ###
+* Introduce system for faction-specific market conditions
+    * Currently have a +10% accessibility condition for pirates and Luddic Path
+* Transfer market: Option to hand to commissioning faction and auto-get governorship
+* Cargo scan doesn't check for heavy armaments if player has commission or alliance
+* Ground battle: Free storage unlock if player is attacker
+* Independents can have a special task group as a treat
+* Build station mission has small chance to not spawn interfering fleet
+* Player special task groups have a teleport button for when they're stuck
+
+### Fixes ###
+* Counter-invasions aren't modified by brawl mode; fix invasion point cost
+* Stellar Networks: prevent marine XP loss when checking Remnant contact missions during remote call
+* Fix submarkets on governed colony not being reset when player loses commission
+* Skip invalid faction starting special items when generating blueprints for own faction start's bonus picker
+* Colony expedition intel doesn't crash if market desc changer isn't running
+* Fix a potential bug with minimum merc company level if player max level is changed
+* Fleet request menu no longer leaks location of hidden bases
+
+### Text ###
+* Clarify counter-invasion text when ended due to invader being repulsed
+* Replace en dashes with hyphens for Chinese version
+* Fix ground battle 'timer for decision' bullet point
+
+### Modding ###
+* Compatibility with newest Adjusted Sector
+* Nex raids and (probably) legacy invasions support Crew Replacer mod
+    * New invasion system to come later, will likely require significant modification
+* Add `isPlayerRuled` setting to faction config (early implementation, largely untested)
+* Add AgentActionListener
+
 ## v0.10.5 "Sierra Nevada" (2022-07-17) ##
 ### Gameplay ###
 * Add counter-invasions vs. player ground battles
