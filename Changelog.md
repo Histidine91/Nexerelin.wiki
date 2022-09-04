@@ -7,14 +7,15 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Currently have a +10% accessibility condition for pirates and Luddic Path
 * Transfer market: Option to hand to commissioning faction and auto-get governorship
 * Cargo scan doesn't check for heavy armaments if player has commission or alliance
-* Ground battle: Free storage unlock if player is attacker
+* Ground battle gives free storage unlock on victory if player is attacker
 * Independents can have a special task group as a treat
 * Build station mission has small chance to not spawn interfering fleet
 * Player special task groups have a teleport button for when they're stuck
+* Remnant mission 3: Can now offer to join operation after fleets move out but before they reach target system; other tweaks
 
 ### Fixes ###
-* Counter-invasions aren't modified by brawl mode; fix invasion point cost
-* Stellar Networks: prevent marine XP loss when checking Remnant contact missions during remote call
+* Counter-invasions aren't modified by brawl mode; fix them adding rather than costing invasion points
+* Stellar Networks: prevent a case of marine XP loss when checking Remnant contact missions during remote call
 * Fix submarkets on governed colony not being reset when player loses commission
 * Skip invalid faction starting special items when generating blueprints for own faction start's bonus picker
 * Colony expedition intel doesn't crash if market desc changer isn't running
