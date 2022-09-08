@@ -12,6 +12,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Recently captured markets can't be transferred to factions hostile to player
 * Build station mission has small chance to not spawn interfering fleet
 * Player special task groups have a teleport button for when they're stuck
+* Remnant mission 2: Add some cool loot to mothership
 * Remnant mission 3: Can now offer to join operation after fleets move out but before they reach target system; increase payment; other tweaks
 * Random sector: Constrain min/max stars in central constellation
 * Add a size-based minimum raid strength to cause unrest from raiding
@@ -24,6 +25,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Colony expedition intel doesn't crash if market desc changer isn't running
 * Fix a potential bug with minimum merc company level if player max level is changed
 * Fleet request menu no longer leaks location of hidden bases
+* Hypershunt encounter: Fix fleet behavior; giving a beta core no longer gives Remnant rep (only alpha core does)
 
 ### Text ###
 * Clarify counter-invasion text when ended due to invader being repulsed
