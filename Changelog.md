@@ -9,9 +9,12 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Cargo scan doesn't check for heavy armaments if player has commission or alliance
 * Ground battle gives free storage unlock on victory if player is attacker
 * Independents can have a special task group as a treat
+* Recently captured markets can't be transferred to factions hostile to player
 * Build station mission has small chance to not spawn interfering fleet
 * Player special task groups have a teleport button for when they're stuck
-* Remnant mission 3: Can now offer to join operation after fleets move out but before they reach target system; other tweaks
+* Remnant mission 3: Can now offer to join operation after fleets move out but before they reach target system; increase payment; other tweaks
+* Random sector: Constrain min/max stars in central constellation
+* Add a size-based minimum raid strength to cause unrest from raiding
 
 ### Fixes ###
 * Counter-invasions aren't modified by brawl mode; fix them adding rather than costing invasion points
@@ -33,6 +36,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * New invasion system to come later, will likely require significant modification
 * Add `isPlayerRuled` setting to faction config (early implementation, largely untested)
 * Add AgentActionListener
+* Own faction setup picker: Fix title in tooltip of non-package blueprints
 
 ## v0.10.5 "Sierra Nevada" (2022-07-17) ##
 ### Gameplay ###
