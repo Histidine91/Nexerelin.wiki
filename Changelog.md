@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.5b (unreleased) ##
+## v0.10.5b (2022-09-17) ##
 ### Gameplay ###
 * Introduce system for faction-specific market conditions
     * Currently have a +10% accessibility condition for pirates and Luddic Path
@@ -10,15 +10,21 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Ground battle gives free storage unlock on victory if player is attacker
 * Independents can have a special task group as a treat
 * Recently captured markets can't be transferred to factions hostile to player
+* Old-style vengeance fleets cancel spawn if spaceport is disrupted
 * Build station mission has small chance to not spawn interfering fleet
 * Player special task groups have a teleport button for when they're stuck
 * Remnant mission 2: Add some cool loot to mothership
 * Remnant mission 3: Can now offer to join operation after fleets move out but before they reach target system; increase payment; other tweaks
 * Random sector: Constrain min/max stars in central constellation
 * Add a size-based minimum raid strength to cause unrest from raiding
+* Fractal Shipworks milestone unlocked by Remnant plus bounty as well
 
 ### Fixes ###
 * Counter-invasions aren't modified by brawl mode; fix them adding rather than costing invasion points
+* Fix bugs with special task group costs 
+    * Fix having multiple special task groups but only paying for one
+    * Fix player special task groups costing supplies for repairs and CR recovery 
+    * Remove the 25% premium paid on supplies and crew salaries (was supposed to be removed previously but this was bugged)
 * Stellar Networks: prevent a case of marine XP loss when checking Remnant contact missions during remote call
 * Fix submarkets on governed colony not being reset when player loses commission
 * Skip invalid faction starting special items when generating blueprints for own faction start's bonus picker
@@ -26,11 +32,13 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix a potential bug with minimum merc company level if player max level is changed
 * Fleet request menu no longer leaks location of hidden bases
 * Hypershunt encounter: Fix fleet behavior; giving a beta core no longer gives Remnant rep (only alpha core does)
+* Fix a bug in alliance join weighting with `ignoreAlignmentForAlliances` setting
 
 ### Text ###
 * Clarify counter-invasion text when ended due to invader being repulsed
 * Replace en dashes with hyphens for Chinese version
 * Fix ground battle 'timer for decision' bullet point
+* Fix a counter-invasion cancellation message
 
 ### Modding ###
 * Compatibility with newest Adjusted Sector
@@ -39,6 +47,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add `isPlayerRuled` setting to faction config (early implementation, largely untested)
 * Add AgentActionListener
 * Own faction setup picker: Fix title in tooltip of non-package blueprints
+* Add `skillsReplace` setting for AIM merc officers
+* Factions marked as 'free start' in their config won't generate planets or be toggleable in random sector
 
 ## v0.10.5 "Sierra Nevada" (2022-07-17) ##
 ### Gameplay ###
