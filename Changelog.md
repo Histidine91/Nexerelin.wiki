@@ -1,6 +1,75 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.6 "Lords of War" (unreleased) ##
+### Gameplay ###
+* Add custom start fleet
+* Add Buy Ship, Military System Bounty and Supply Rebellion missions, and a contact version of conquest mission
+* Increase reward of existing conquest and build station missions
+* Adjust behavior of liberation outcome for rebellions 
+    * Previously would happen if a new faction that was Suspicious or better with rebel faction took over the market
+	* Now requires the new owner to be at least Welcoming, and if liberator is a non-player faction it will give the planet to rebel faction
+	* Peaceful transfer of market to rebel faction also counts as liberation
+* Ground battle improvements
+    * Combat on an industry can disrupt it for up to its base disrupt time from a marine raid 
+        * Depends on local attacker damage dealt that round compared to local defender damage dealt, scaling from zero at equal strength to full time at attacker strength being twice defender strength
+        * Attacker must do at least 15% more damage than defender to inflict any disruption
+    * Inspire gives 25% bonus XP (was zero)
+* Unrest from raiding is reduced based on existing unrest
+* Market transfer no longer requires the spaceport not be disrupted, only that it exists
+* Player gains XP monthly based on size and profit margin of colonies personally governed
+* New dialog options for removing AI core admin
+* Add alpha core to Sindria's High Command, drone replicator to Volturn's ground defenses
+* Add a new raid task to the decivilized planet random encounters
+* Remnant mission adjustments/fixes
+* Player special task groups: Another attempt to fix losing variants; don't allow training commanders in hidden skills
+* Settings option for factions to start invasions only after player faction is created
+* Try to make agent sabotage industry count for completing Nex's disrupt industry mission
+* Hiring AIM mercs gives a bit of rep with the relevant faction
+* Restrict starting contacts to certain posts (e.g. base commander)
+* Random sector improvements
+    * Strengthen defenses on markets when they are given a synchrotron core or pristine nanoforge
+    * IndEvo Salvage Yards require heavy industry instead of excluding it
+* League has 0.5 corporate alignment, Diktat has 0.5 technocratic alignment
+
+### UI ###
+* Ground battles: New GUI for selecting industry destination/target
+* Ongoing ground battles can be opened from the military options menu
+* Operative repeat relations won't happen if another action is manually queued
+* Mining cooldown bar works with UI scaling
+* Revamp some parts of mining info display
+
+### Fixes ###
+* Fix storage unlock crash after ground battle if storage submarket is absent for any reason
+* Fix faction commission crash with Boggled PK
+* Smuggling doesn't cause trading-with-enemies penalty
+* Try to fix a bug with incorrectly attributed rep loss after supplying a successful rebellion
+* Work around framerate drop when viewing many blueprints in new game bonus picker
+* Fix a weird sector manager crash
+* Max relations between two factions can't drop below -100 (e.g. if you sat bomb too many times)
+* Fix ground battle UI spamming texture loads
+* Fix a bug where colony expedition might fail when attempting autoresolve
+* Fix a bug where conquest missions could underpay due to heavy industry anti-exploit
+* Fix special task group interrogating player even with transponder already on
+* Fix invisible Brother Cotton in random sector
+* Fix player colonies not having admins on comm board sometimes
+
+### Text ###
+* Write strength effect of rebellion-related contributions/transactions to dialog
+* Add some Sierra thoughts after Remnant missions 2 and 3
+* Remove some out-of-place jokes from dialogs
+* Random sector tooltip warns of mod incompatibilities
+
+### Modding ###
+* Various compatibility changes for Crew Replacer mod
+    * Added the following CR jobs for ground battles:
+        * `nex_groundBattle_marines`
+        * `nex_groundBattle_heavyarms`
+        * `nex_groundBattle_tankCrew`
+* Add relevant Nex functions to some UAF admins
+* Faction rulers generate autonomous colony income from faction markets they don't control directly 
+* Move autonomous colony income mults to settings.json
+
 ## v0.10.5b (2022-09-17) ##
 ### Gameplay ###
 * Introduce system for faction-specific market conditions
