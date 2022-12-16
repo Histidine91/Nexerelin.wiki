@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.6 "Lords of War" (unreleased) ##
+## v0.10.6 "Lords of War" (2022-12-17) ##
 ### Gameplay ###
 * Add custom start fleet
 * Add Buy Ship, Military System Bounty and Supply Rebellion missions, and a contact version of conquest mission
@@ -23,6 +23,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add a new raid task to the decivilized planet random encounters
 * Remnant mission adjustments/fixes
 * Player special task groups: Another attempt to fix losing variants; don't allow training commanders in hidden skills
+* Fleets can be requested from allied markets
 * Settings option for factions to start invasions only after player faction is created
 * Try to make agent sabotage industry count for completing Nex's disrupt industry mission
 * Hiring AIM mercs gives a bit of rep with the relevant faction
@@ -47,6 +48,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Work around framerate drop when viewing many blueprints in new game bonus picker
 * Fix a weird sector manager crash
 * Max relations between two factions can't drop below -100 (e.g. if you sat bomb too many times)
+* Fix Hegemony not inspecting colonies of player with Hegemony commission
 * Fix ground battle UI spamming texture loads
 * Fix a bug where colony expedition might fail when attempting autoresolve
 * Fix a bug where conquest missions could underpay due to heavy industry anti-exploit
