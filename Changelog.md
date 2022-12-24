@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.6b (2022-12-25) ##
+## v0.10.6b (2022-12-24) ##
 * Reduce market size multiplier for XP from colony profits
     * Was (size), now (size - 2) with floor of 0.5
 * Fix crash on starting a Derelict Empire game
