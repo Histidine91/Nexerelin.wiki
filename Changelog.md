@@ -1,6 +1,18 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.6b (2022-12-25) ##
+* Reduce market size multiplier for XP from colony profits
+    * Was (size), now (size - 2) with floor of 0.5
+* Fix crash on starting a Derelict Empire game
+* Don't auto-abort recruit operative action on own markets
+* Fix a previous-version-save compatibility issue with ongoing ground battles
+* Fix/improve Crew Replacer handling
+    * Show available amounts of all usable commodities, and breakdown of commodities used by each unit
+    * Fix commodity transformation bug
+    * Fix unit composition after splitting
+* Fix possible double payment of commission bounty for kills
+
 ## v0.10.6 "Lords of War" (2022-12-17) ##
 ### Gameplay ###
 * Add custom start fleet
