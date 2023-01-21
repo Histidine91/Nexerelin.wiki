@@ -1,6 +1,18 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.6c (unreleased) ##
+* Update handling of ApproLight's Unos station in random sector
+* Draw map location and arrows of special task group in intel screen
+* Fix issues with zero or negative profit/cost in calculating XP from profitable colonies
+* Fix a savegame load failure involving AIM merc fleets
+* Fix a random sector generation crash when no enabled factions have synchrotrons
+* Fix/refactor a new game custom start fleet bug 
+    * Previously if selecting a faction, then going back and selecting own faction, the available ships would still be from the previous faction
+* Buy ship mission: Fix DP check, add a `nex_buy_ship_mission_exclude` tag to prevent its use in mission
+* Fix transponder check in supply rebels mission
+* Fix briefing text in contact conquest mission
+
 ## v0.10.6b (2022-12-24) ##
 * Reduce market size multiplier for XP from colony profits
     * Was (size), now (size - 2) with floor of 0.5
