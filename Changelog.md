@@ -1,14 +1,19 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.6c (unreleased) ##
+## v0.10.6c (2023-01-27) ##
 * Update handling of ApproLight's Unos station in random sector
 * Draw map location and arrows of special task group in intel screen
 * Fix issues with zero or negative profit/cost in calculating XP from profitable colonies
 * Fix a savegame load failure involving AIM merc fleets
+* Fix buy ship crash when selecting no ships
+* Fix crash if using Ignis Pluvia ability with no available targets
 * Fix a random sector generation crash when no enabled factions have synchrotrons
+* Fix fleet request origin list
+    * Previously it didn't list player faction markets if player had a commission and commissioner was allied with anyone
 * Fix/refactor a new game custom start fleet bug 
     * Previously if selecting a faction, then going back and selecting own faction, the available ships would still be from the previous faction
+* Fix AI core bribe of Omega encounter not actually giving up any cores
 * Buy ship mission: Fix DP check, add a `nex_buy_ship_mission_exclude` tag to prevent its use in mission
 * Fix transponder check in supply rebels mission
 * Fix briefing text in contact conquest mission
