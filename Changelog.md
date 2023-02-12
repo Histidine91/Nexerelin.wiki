@@ -1,6 +1,27 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.10.6d (2023-02-12?) ##
+### Gameplay ###
+* Disable pirates' accessibility bonus condition pending review (it may flatten prices in the sector too much)
+
+### GUI ###
+* Ground battle: Heavy units waiting in orbit have the mechanized assault bonus displayed if they are on the attacking side
+
+### Fixes ###
+(note: these fixes do not apply if the bugs are already in the save)
+* Fix a rare save-breaking bug when saving immediately after giving orders to a special task group
+* (officially) Fix incompatibility with MOSS mod manager
+* Fix player special task group not costing any upkeep if killed and revived
+* Fix oddities with Sitnalta system name in UI
+* Prevent some missions from generating in star systems they shouldn't
+* Fix being able to accept ceasefire offers twice
+* Ship size rule for buy ship mission uses externalized strings
+
+### Modding ###
+* Save starting player faction to sector memory
+* Allow blocking AIM representatives from specific markets with `$nex_no_AIM_representative` memory key
+
 ## v0.10.6c (2023-01-27) ##
 * Update handling of ApproLight's Unos station in random sector
 * Draw map location and arrows of special task group in intel screen
