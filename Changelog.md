@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.6d (2023-02-12?) ##
+## v0.10.6d (2023-02-12) ##
 ### Gameplay ###
 * Disable pirates' accessibility bonus condition pending review (it may flatten prices in the sector too much)
 
@@ -19,7 +19,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Ship size rule for buy ship mission uses externalized strings
 
 ### Modding ###
-* Save starting player faction to sector memory
+* Save starting player faction to sector memory as `$nex_startingFactionId`
 * Allow blocking AIM representatives from specific markets with `$nex_no_AIM_representative` memory key
 
 ## v0.10.6c (2023-01-27) ##
