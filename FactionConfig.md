@@ -40,7 +40,7 @@ This page documents the various faction config tags.
 
 ### startRelationships ###
 * Object (default {})
-* Specify a table of other factions and their starting relationships with the config faction (ranges from -1 to 1). Overriden by the random starting relationships option. Only applied in non-random sector, except when `useConfigRelationshipsInNonRandomSector` is set.
+* Specify a table of other factions and their starting relationships with the config faction (ranges from -1 to 1). Overriden by the random starting relationships option. Only applied in random sector, except when `useConfigRelationshipsInNonRandomSector` is set.
 
 ### minRelationships ###
 ### maxRelationships ###
