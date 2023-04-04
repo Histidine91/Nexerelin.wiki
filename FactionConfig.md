@@ -197,7 +197,15 @@ This page documents the various faction config tags.
 * If true, will allow functionality like mod's Remnant raids
 
 ## Starting ships ##
-TBD
+As an example from player config:
+```json
+    "startShipsCombatLarge":[
+      ["swp_vulture_sta", "swp_striker_ass", "wolf_Assault"],
+      ["eagle_Balanced", "sunder_Assault", "brawler_Elite"]
+    ],
+```
+* The Combat (large) starting fleet type is defined as an array with two possible sets of starting ships, which the player can cycle through in the starting fleet picker when setting up a new game. Each set here has three ships: a cruiser, a destroyer, and a frigate; however, any new ship sets added may choose to have a different number and combination of ships.
+* Ship sets are arrays of variant IDs. The first starting set contains two variants from the [Ship/Weapon Pack](https://bitbucket.org/modmafia/ship-weapon-pack/src) mod; if a set contains any invalid variants (e.g. the variant does not exist), the entire set will be hidden. This means ship sets relying on other mods can be safely added; Nexerelin will automatically hide the set as needed.
 
 ## Fleet names ##
 Available name tags are:
