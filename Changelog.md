@@ -96,8 +96,9 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * "Use ally gear" behavior in invasions/raids doesn't use Legio Infernalis stuff (lazy hax to prevent sharing of daemons)
 * Ceasefire offer sound is customizable in config json
 * AIM merc officers can have Combat Chatter character IDs set in config
+* AIM merc ships do not count towards Automated Ships requirements/limits
 * Add option to prevent NPC invasion of markets that exist at start of game
-* Set $nex_randomSector global memory key on game start
+* Set `$nex_randomSector` global memory key on game start
 
 ## v0.10.6d (2023-02-12) ##
 ### Gameplay ###
