@@ -3,10 +3,12 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ## v0.10.6y (2023-05-12, beta) ##
 * Fix random sector crashes
-* Fix a 0.10.6x crash with Roider Union
-* Fix a remaining case of unsubstituted $market name
+* From 0.10.6x:
+    * Fix a 0.10.6x crash with Roider Union
+    * Fix a remaining case of unsubstituted $market name
+    * Fix having meeting with Baird even after skipping story
 
-## v0.10.6x (2023-05-08, beta) ##
+## v0.10.6x (2023-05-08, closed beta) ##
 * Initial compatibility with Starsector 0.96, MagicLib 1.0.0, LunaLib 1.7 and Unofficial New Game Plus 2.2.0
 
 ### Gameplay ###
