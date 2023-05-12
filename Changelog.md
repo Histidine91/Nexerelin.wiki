@@ -1,7 +1,12 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.10.6x (2023-05-07, beta) ##
+## v0.10.6y (2023-05-12, beta) ##
+* Fix random sector crashes
+* Fix a 0.10.6x crash with Roider Union
+* Fix a remaining case of unsubstituted $market name
+
+## v0.10.6x (2023-05-08, beta) ##
 * Initial compatibility with Starsector 0.96, MagicLib 1.0.0, LunaLib 1.7 and Unofficial New Game Plus 2.2.0
 
 ### Gameplay ###
@@ -98,6 +103,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * AIM merc officers can have Combat Chatter character IDs set in config
 * AIM merc ships do not count towards Automated Ships requirements/limits
 * Add option to prevent NPC invasion of markets that exist at start of game
+* Remnant custom production contract excludes anything with restricted tag
 * Set `$nex_randomSector` global memory key on game start
 
 ## v0.10.6d (2023-02-12) ##
