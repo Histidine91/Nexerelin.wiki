@@ -13,6 +13,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix Remnant mission 2 not being completable
 * Rebellion intel doesn't print no-relationship-changes to notification on event end
 * Add relevant arrows to maps in destination picker dialogs (e.g. operative travel action, special task group orders)
+* Add mining strength for Jackhammer
+* Lower volume of ground battle outcome SFX slightly
 
 ## v0.10.6y (2023-05-12, beta) ##
 * Fix random sector crashes
