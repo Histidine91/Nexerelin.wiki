@@ -317,6 +317,15 @@ The use of the name values is best illustrated by the following example for Ludd
 * Each entry is an array of arrays (so 3 levels of arrays in total). 
     * The deepest array has 2 String elements: special item ID (e.g. `"midline_package"`) and data (usually empty string, but can specify the hull/wing/weapon/ ID of a specific item blueprint).
     * Multiple level 3 arrays can be stored in a level 2 array. One item from each level 2 array will be picked at start.
+* Example using a modified player.json:
+```json
+    "startSpecialItems":[
+        [["low_tech_package", ""], ["midline_package", ""], ["high_tech_package", ""], ["XIV_package", ""], ["missile_package", ""]],
+        [["modspec", "targetingunit"]]
+    ],
+```
+* The first row is a level 2 array containing five level 3 arrays, each representing a different blueprint package. The second row is a level 2 array containing 1 level 3 array, representing the Integrated Targeting Unit modspec.
+* At game start (if choosing the 'own faction' starting faction) the player will receive the ITU modspec, and one randomly selected blueprint package from the five available.
 
 ### allowAgentActions ###
 ### allowPrisonerActions ###
