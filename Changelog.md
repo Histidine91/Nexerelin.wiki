@@ -27,6 +27,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Tigra City has sparse ore and poor farmland instead of moderate ore
     * Eventide has midline instead of high tech battlestation
 * Pirate/Pather commissions will mitigate the Hostile Activity contributions from their respective factions
+* Player special task groups get a 20% discount on operating expenses
+    * Revive costs unchanged
 * Selling survey data to a faction will increase its chances of being picked for colony expedition
     * Faction loses its bonus after being successfully picked
 * Add a new game setting to disable having neighbors in own faction start (non-random sector only)
@@ -36,6 +38,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Pirate activity on NPC markets won't target non-hostile markets
 * Remove Luddic Path's factional market condition (+10% accessibility)
 * Factions vote yes on alliance vote if their current relationship is the same as the target one
+* Can offer RAT abyss cores to the hypershunt discovery encounter
 
 ### UI ###
 * Invasion point stockpiles are shown in diplomacy profiles and strategy AI intel items
