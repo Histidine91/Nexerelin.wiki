@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.11.1 "Clausewitz Protocol (2024-01-13) ##
+## v0.11.1 "Clausewitz Protocol" (2024-01-13) ##
 ### Changes from beta 0.11.0x ###
 * Strategy AI fixes/adjustments
     * Don't start wars with negative diplomacy actions if war weariness too high
