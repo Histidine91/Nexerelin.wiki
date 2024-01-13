@@ -1,13 +1,13 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.11.1 "Clausewitz Protocol (unreleased) ##
+## v0.11.1 "Clausewitz Protocol (2024-01-13) ##
 ### Changes from beta 0.11.0x ###
 * Strategy AI fixes/adjustments
     * Don't start wars with negative diplomacy actions if war weariness too high
-	* Try to fix offensive fleet actions being used against non-hostile markets sometimes
-	* Add a setting for hiding strategic AI of other factions from intel
-	* Strategy AI doesn't try to build stuff on player-governed markets (unless AI faction is player)
+    * Try to fix offensive fleet actions being used against non-hostile markets sometimes
+    * Add a setting for hiding strategic AI of other factions from intel
+    * Strategy AI doesn't try to build stuff on player-governed markets (unless AI faction is player)
 * Rework ceasefire prevention check, should be more reliable now
     * Factions should not ceasefire if military action between the two sides is ongoing, counting allies
     * Invasions, raids etc. will not block ceasefire if still in the initial planning stage
@@ -18,20 +18,24 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Destroyed ships still have an officer survival chance if crewLossMult < 1
 * Raids no longer attack hidden markets in the target system
 * Fixes
-	* Fix custom starts being broken by new backgrounds feature
-	* Fix non-transponder cargo scan still checking for heavy arms while commissioned/allied
-	* Random sector/own faction doesn't put markets on NOT_RANDOM_MISSION_TARGET entities (like Sentinel)
-	* Fix error from merc fleet gen plugin not being restored on game load
-	* Fix transmitting update when a rebellion suppression fleet is defeated
-	* Fix 'alliance offer to own commissionee' bug
-	* Fix when lower relations action chooses to show min relations
+    * Fix custom starts being broken by new backgrounds feature
+    * Fix non-transponder cargo scan still checking for heavy arms while commissioned/allied
+    * Random sector/own faction doesn't put markets on NOT_RANDOM_MISSION_TARGET entities (like Sentinel)
+    * Fix error from merc fleet gen plugin not being restored on game load
+    * Fix transmitting update when a rebellion suppression fleet is defeated
+    * Fix 'alliance offer to own commissionee' bug
+    * Fix logic for when lower relations action chooses to show min relations
+	* Fix a rare crash with strategic AI raids
+	* Try to prevent cases of covert actions targeting self or friendly
 * Salvation mission points player more directly to Arroyo
+* Wiping out independents no longer removes them from market transfer list
+* Show daily invasion point increments in diplomacy profile and strategic AI intel
 * [Modding] Reduce priority of our reputation action response plugin, and don't run it unless the action is one we care about
 * [Modding] Ground battle features, fixes
     * Delegate some GroundUnit functionality to a new, customizable GroundUnitPlugin
     * Buttons to create ground unit types can be tied to a player memory key, will be hidden if not present
         * This also applies to the commodity amount display for the commodities those units use
-    * Fix ground units not using morale mult from config
+    * Fix ground units using a bunch of hardcoded stats instead of reading from config
 
 ### Gameplay ###
 * Develop strategic AI to a releasable state
