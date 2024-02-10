@@ -1,6 +1,16 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.1b (2024-02-11) ##
+* Compatibility with Starsector 0.97
+* Fix some logic in faction respawn
+    * Previously eliminated non-playable factions will no longer be marked as 'alive' if they get a market again
+    * Factions that shouldn't have strategic AI will no longer get one when respawning
+    * Avoid potential cases of double counting respawn attempts
+* Fix NPC heavy units in ground battles not having their fleet set
+* Log an error and continue instead of CTD if ground battle tries to load a plugin that doesn't exist
+* Diplomacy events should no longer happen in new game time pass
+
 ## v0.11.1 "Clausewitz Protocol" (2024-01-13) ##
 ### Changes from beta 0.11.0x ###
 * Strategy AI fixes/adjustments
