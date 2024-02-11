@@ -7,6 +7,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Previously eliminated non-playable factions will no longer be marked as 'alive' if they get a market again
     * Factions that shouldn't have strategic AI will no longer get one when respawning
     * Avoid potential cases of double counting respawn attempts
+* Compatibility with Starsector 0.97
 * Fix NPC heavy units in ground battles not having their fleet set
 * Log an error and continue instead of CTD if ground battle tries to load a plugin that doesn't exist
 * Diplomacy events should no longer happen in new game time pass
