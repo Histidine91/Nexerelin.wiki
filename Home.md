@@ -6,3 +6,4 @@ Welcome to the Nexerelin wiki!
 * [Faction config files](FactionConfig)
 * [Alliance help](Alliances)
 * [Mining help](Mining)
+* [Strategic AI](Strategy-AI)
