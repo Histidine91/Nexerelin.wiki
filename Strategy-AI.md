@@ -41,4 +41,43 @@ Some of the tags are quite important, as they control the concern's priority and
 Each AI has `MILITARY`, `ECONOMIC` and `DIPLOMATIC` modules, primarily to help organize them in the intel GUI. A fourth `EXECUTIVE` module handles the actions afterwards.
 
 ## Concern's Java class
-Your concern should extend `BaseStrategicConcern`. The following methods in the class are important to override: (TBD)
+Your concern should extend `BaseStrategicConcern` or one of its existing subclasses. Look at the Nexerelin API for examples.
+
+Some important methods in the strategic concern class that your implementation should override:
+* `generate`: Called when an AI module wants to create a new concern. Check if we can/should actually generate this concern; if so, set all relevant internal variables for this concern, and return true. Return false if we should not create this concern.
+* `isValid`: Called at every strategy meeting after the one where the concern was generated. See if we should keep it around or cancel the concern, returning true or false accordingly. 
+* `update`: Called at every strategy meeting after the one where the concern was generated, after `isValid`. See whether we should change the priority, etc. If need be, we can terminate the concern here as well.
+* `isSameAs`: Used to check whether this concern is the same as a concern we already have (e.g. if we have two revanchism concerns targeting the same market).
+* `createTooltipDesc`: What it says on the tin.
+
+Some others that might be of interest:
+* `applyPriorityModifiers`: If you want custom logic for modifying the priority of a concern, do it here.
+
+## Writing an action
+Also in `strategicAIConfig.json`:
+```json
+	# for an action to be usable for a concern, they need to have at least one matching tag
+	# the economy/military/diplomacy tags are also used for prioritization of concerns and actions based on the faction's alignment
+	"actions":{
+		"invasion":{
+			"name":"Invasion",
+			"classPath":"exerelin.campaign.ai.action.fleet.InvasionAction",
+			"cooldown":45,			# how long after action completion before a new action can be taken for the concern; default 30
+			"antiRepetition":30,	# reduction in action priority if recently used elsewhere, decays over time; default 25
+			"chance":0.85,			# if the roll fails, skip the action before even checking its priority
+			# wartime actions can only be used when at war
+			"tags":["military", "market", "canInvade", "unfriendly", "aggressive", "wartime", "useIfSurplusShips"],
+		},
+```
+Tags work much the same as described for concerns.
+
+## Action's java class
+Your concern should extend `BaseStrategicAction` or one of its existing subclasses. Look at the Nexerelin API for examples.
+
+Actions work by creating another Java object that implements `StrategicActionDelegate`. For instance, `InvasionAction` creates an invasion fleet event, which reports back to `InvasionAction` on its current status or outcome, and can be terminated if we decide to abort the action.
+* Your action can be its own delegate if needed, e.g. if you don't have or want to implement a separate class for it.
+
+Some important methods in the strategic action class that your implementation should override:
+* `generate`: Much like the concern version; check if we can/should actually create and run this action; if so, set all relevant internal variables for this concern, initiate the action and return true. Return false if we should not create this action.
+* `canUse`: Preliminary checks for whether we should actually use this action for the specified concern.
+* `applyPriorityModifiers`: If you want custom logic for modifying the priority of an action, do it here.
