@@ -83,3 +83,8 @@ Some important methods in the strategic action class that your implementation sh
 * `generate`: Much like the concern version; check if we can/should actually create and run this action; if so, set all relevant internal variables for this concern, initiate the action and return true. Return false if we should not create this action.
 * `canUse`: Preliminary checks for whether we should actually use this action for the specified concern.
 * `applyPriorityModifiers`: If you want custom logic for modifying the priority of an action, do it here.
+
+### Action delegates
+An intel class that is used as part of a strategic action may implement the `StrategicActionDelegate` interface. For example, `InvasionIntel` is used as a delegate for `InvasionAction`. The interface methods allow the delegate to report its current progress to the action and receive abort commands if needed.
+
+Every action needs a delegate, but in a pinch this can be the action itself (in which case the action should call `delegate = this;` in its `generate()` method).
