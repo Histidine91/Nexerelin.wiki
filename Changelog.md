@@ -36,6 +36,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Increase bonus XP for agent action SP use and ground battle Inspire
 * NPC special task groups 1/13th smaller, respawn delay 30 -> 60
 * Proxy raids launched by strategic AI won't be hostile to sponsor faction
+* Base strike missions should happen half as often or less
 
 ### UI ###
 * Boolean settings to disable invasions/raids/sat bombs and colony expeditions
