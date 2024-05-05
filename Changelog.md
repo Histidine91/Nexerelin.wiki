@@ -2,7 +2,7 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ## v0.11.2 "Concert of Persea" (unreleased) ##
-## Gameplay ##
+### Gameplay ###
 * Alliance fixes/improvements
     * NPCs joining or merging an alliance requires player consent if player is a member
     * Fix strategic AI spamming player with invites to an existing alliance 
@@ -37,16 +37,16 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * NPC special task groups 1/13th smaller, respawn delay 30 -> 60
 * Proxy raids launched by strategic AI won't be hostile to sponsor faction
 
-## UI ##
+### UI ###
 * Boolean settings to disable invasions/raids/sat bombs and colony expeditions
 * Faction directory won't display factions that only have hidden markets
 
-## Text ##
+### Text ###
 * Clarify intel text when tribute is cancelled by external factors
 * Fix inconsistent captain's pronouns in 'File Drawer Problem' mission
 * Market desc changer handles player colonize/abandon
 
-## Bugfixes ##
+### Bugfixes ###
 * Fix undersupplied market concern crashing on update() if no producers left
 * Fix an unusual crash with player special task group on game load
 * Fix NPC factions not invading if their invasion point capacity has reached the minimum allowed
@@ -62,7 +62,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Maybe fix prices not updating sufficiently after delivering commodities to suppress rebellion
 * NPC ground units shouldn't be able to deploy if their fleet is destroyed (if fleets were not abstracted on battle start)
 
-## Modding ##
+### Modding ###
 * Ground battle stuff
     * Add some config options for ground battle attacker and defender strengths
     * Fixes/improvements in support for custom ground unit types and Crew Replacer mod
@@ -70,7 +70,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Add handling for HMI Fang and Draco market conditions, AotD Planetary Defense Bureau industry
 * Add some relevant getters/setters for insurance intel
 
-## Misc ##
+### Misc ###
 * End vanilla faction hostilities on loading Nex into existing save
 * Update Silverlight variants for new OP costs
 
