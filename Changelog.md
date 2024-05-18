@@ -1,7 +1,19 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.11.2 "Concert of Persea" (unreleased) ##
+## v0.11.2 "Concert of Persea" (2024-05-18) ##
+### Changes from beta 0.11.1x ###
+* Can't weaken rebellions by buying more goods on the black market than were sold into it
+* Player special task groups will use a gate if both they and the task target are in gate systems
+* 'No invade story-critical markets' and 'no invade starting markets' settings won't affect raids or blockades
+* Fix free port crisis crash when no eligible factions
+* Fix crash on start when using ApproLight in random sector
+* Fix strategic AI ignoring 'invasions only after player colony' setting and a bug in fleet event targeting
+* Fix random sector memkey being set only after new game time pass
+* Fix blockades always being replaced by invasions with strategic AI off
+* Alliance offer intel includes relevant strategic AI info and link button if applicable
+* Don't double stack defenses on Agreus when Ko Combine mod is running
+
 ### Gameplay ###
 * Alliance fixes/improvements
     * NPCs joining or merging an alliance requires player consent if player is a member
