@@ -1,6 +1,17 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.2b (2024-06-02) ##
+* Blockade nerfs
+    * When strategic AI is off, conversion ratio from raids 0.3 -> 0.2, further halved if invasions are disabled in config
+        * Conversion ratio is configurable as nex_raidToBlockadeConversionFreq value in settings.json
+    * When strategic AI is on, blockade action has 50% chance to not be considered as an action for any given concern
+    * Remove 35% invasion point discount for blockades
+    * Blockade period 180 -> 120 days
+* Fix a concurrent modification exception when bulk reviving ships in special task groups
+* Prevent a crash with UNGP's John Wick rule
+* Fix a dialog interaction in police colony crisis
+
 ## v0.11.2 "Concert of Persea" (2024-05-18) ##
 ### Changes from beta 0.11.1x ###
 * Can't weaken rebellions by buying more goods on the black market than were sold into it
