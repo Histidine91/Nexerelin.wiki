@@ -2,8 +2,8 @@
 This is my personal fork of the old [Exerelin](http://fractalsoftworks.com/forum/index.php?topic=6053.0) mod for Starsector, given its own thread because I wanted to be able to maintain my own OP. It is essentially a reimplementation of Zaphide's project (and in fact uses it as a codebase), but updated for new Starsector versions. It is compatible with most faction mods.
 
 ## I don't want all the features (like invasions and such). How do I turn them off? ##
-You can disable most settings in the config files, of which the most notable is [tt]Nexerelin/exerelin_config.json[/tt]. 
-If you have the LunaLib mod, you can edit that file's settings using the ingame menu.
+You can disable most settings in the config files, of which the most notable is `Nexerelin/exerelin_config.json`. 
+If you have the LunaLib mod, you can edit that file's settings using the ingame menu (press F2 in main menu or on campaign map).
 
 Some settings of interest may include:
 
@@ -15,7 +15,6 @@ Some settings of interest may include:
 * `colonyExpeditionInterval`: Approximate interval between colony expeditions by NPC factions.
 * `colonyExpeditionsOnlyAfterPlayerColony`
 
-
 Other configuration settings can also be found in [tt]Nexerelin/data/config/settings.json[/tt], although the ones here are put here because you shouldn't usually want to modify them.
 
 ## How do I win the game? ##
@@ -23,6 +22,9 @@ Other configuration settings can also be found in [tt]Nexerelin/data/config/sett
 * **Diplomatic victory**: You are friendly or better with every faction.
 * **Story victory**: Complete the Galatia Academy quest.
 Note that pirate-type factions (including Luddic Path) are not counted for victory conditions with default config settings.
+
+## How do I turn off diplomacy/operative notifications from unrelated factions? ##
+Change 'Diplomacy event filter level' and 'Operative event filter level' in the ingame mod settings menu, or the corresponding settings in `Nexerelin/exerelin_config.json` file if you don't have LunaLib.
 
 ## How do I disable a vanilla faction from interacting with the invasions, diplomacy and such? ##
 Open its faction config in `data/config/exerelinFactionConfig`] and set the `playable` tag to false.
