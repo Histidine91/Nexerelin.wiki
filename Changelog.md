@@ -1,6 +1,17 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.2c (2024-06-15) ##
+* Add option for player faction to automatically resist the police colony crisis
+* Fix some dialog options for vanilla colony crises being removed
+    * This bug made the negotiation options for Luddic Church and Sindrian Diktat crises inaccessible
+* Fix strategic AI not being able to form new alliances
+* Fix multiple player special task groups sharing the same financial report node until next game load
+* NPC operatives don't try to sabotage non-disruptable industries
+* Lost scientist mission should work if retried
+* Diktat colony crisis shows appropriate texts if PAGSM mod is running
+* GroundBattleLog supports custom message types
+
 ## v0.11.2b (2024-06-02) ##
 * Blockade nerfs
     * When strategic AI is off, conversion ratio from raids 0.3 -> 0.2, further halved if invasions are disabled in config
