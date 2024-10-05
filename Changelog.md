@@ -1,6 +1,60 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.2x (beta, 2024-10-06) ##
+### Gameplay ###
+* Expand the 'skip story' option to support specific amounts of progress, and multiple vanilla/mod quest chains
+* Rebellions from low stability should obey some invasion config options
+    * Specifically the 'no invasions until player colony' and 'no invasions of core worlds' rules
+* Strategic AI can act to help allies against a faction not currently hostile to the AI faction
+* Adjust some alliance war/peace vote behavior
+    * On war declaration, add -5 relations padding so random rep gains won't push the faction back over the peace threshold
+	* Factions that are not at war with each other following a vote should avoid deliberately going to war for some time after
+* Add a config option for player special task group maintenance costs
+* Player special task groups can use wormholes
+* Starlight Cabal from Underworld is now a pickable faction at start
+* Marine XP gain from ground battles now based on share of damage dealt
+* Change some handling of invasion points to avoid large overdrafts
+* Fighting in a system with player outpost doesn't reduce colony crisis points any more
+* Remove EMP that doesn't actually work from Silverlight's Alicorn
+* Added config option for price multiplier in NPC 'buy ships' mission
+* Add a settings.json option for pirate/Pather bases to spawn even when their factions are dead
+
+### GUI ###
+* Blueprint swap at Prism Freeport gives ship/fighter preview
+* Invasion point counter in diplomacy profile and strategic AI page has a breakdown tooltip
+
+### Bugfixes ###
+* Fix for AI core drops being reduced by Automated Ships skill, by Lukas04
+* Abyss gate in RAT shouldn't mess with player special task group behavior anymore
+* Fix sat bomb events not taking place if invasions are disabled
+* Fix a potential crash with IndEvo ambassadors
+* Ground battle fixes
+	* Can no longer join ground battles from the right place in another star system
+	* Defending ground units with an associated fleet don't lose planet-side bonuses if their fleet is within support range
+* IndEvo artillery stations get their faction set correctly on market capture
+* Fix intimidate option not working in File Drawer Problem
+* Fix Illustrated.Entities incompatibility on captured markets
+* Fix some likely mod incompatibilities when modifying NPC fleet join battle behavior
+* Fix improper behavior of AI admins when market is captured
+* Fix memory leak with custom start fleet
+* Remnant dead drop complication fleets are low rep impact, like vanilla
+* Some agent actions will auto-abort if target faction is now an ally (unless action is by player)
+
+### Misc. ###
+* Add projectile trails to Silverlight's Alicorn
+* Typo fixes by nissa
+
+### Modding ###
+* Various bits of Second in Command compatibility
+* Some Strategic AI refactors
+    * In particular, `reapplyPriorityModifiers` is called from AI module after generation, instead of the concern always having to do it
+	* Executive module has getters for the number of actions a faction can take per meeting, and the `StatBonus` required to change this
+* Reduce the number of libraries needed at compile time
+    * Removed: ApproLight, Knights Templar, Underworld
+	* Added: Second in Command
+* Custom starts can hide or disable themselves in their script
+
 ## v0.11.2c (2024-06-15) ##
 * Add option for player faction to automatically resist the police colony crisis
 * Fix some dialog options for vanilla colony crises being removed
