@@ -13,8 +13,8 @@ Mods can define their own concerns and actions in `data/config/exerelin/strategi
 ## How it works
 * Every so often the AI generates a bunch of 'strategic concerns', which are things like 'we can make a profit by producing more of this commodity' or 'this other faction holds a market that rightfully belongs to us' or 'our war weariness is high'.
 * Each concern has a priority score, with the priority and the broader choice of concerns varying between factions based on their alignments and traits.
-* The faction then picks the top 3 concerns by priority, and for each one generates a bunch of possible 'actions' to address the concern, and tries to do the action with the highest priority score.
-* Typical actions are raids/invasions, diplomacy actions, operative actions, and industry construction.
+* The faction then picks the top 3 concerns by priority, and for each one generates a bunch of possible 'actions' to address the concern. It checks whether each action is usable for the concern, generates a priority score if yes, then picks the highest-priority action.
+    * Typical actions are raids/invasions, diplomacy actions, operative actions, and industry construction.
 
 # For modders
 (work in progress)
@@ -49,8 +49,10 @@ Some important methods in the strategic concern class that your implementation s
 * `generate`: Called when an AI module wants to create a new concern. Check if we can/should actually generate this concern; if so, set all relevant internal variables for this concern, and return true. Return false if we should not create this concern.
 * `isValid`: Called at every strategy meeting after the one where the concern was generated. See if we should keep it around or cancel the concern, returning true or false accordingly. 
 * `update`: Called at every strategy meeting after the one where the concern was generated, after `isValid`. See whether we should change the priority, etc. If need be, we can terminate the concern here as well.
-* `isSameAs`: Used to check whether this concern is the same as a concern we already have (e.g. if we have two revanchism concerns targeting the same market).
 * `createTooltipDesc`: What it says on the tin.
+
+Methods that should be used but aren't:
+* `isSameAs`: Intended to check whether this concern is the same as a concern we already have (e.g. if we have two revanchism concerns targeting the same market). Not actually used in current Nex code, I just do the check directly in `generate`.
 
 Some others that might be of interest:
 * `applyPriorityModifiers`: If you want custom logic for modifying the priority of a concern, do it here.
