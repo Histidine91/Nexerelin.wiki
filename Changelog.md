@@ -3,12 +3,10 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ## v0.11.3 "Planet Tales" (2024-11-30) ##
 ### Changes from beta 0.11.2x ###
+* Blockades will end if no markets of the target faction remain in system; capturing a blockaded market will remove the blockade condition
 * Player-requested invasion fleets will make the captured markets autonomous if player has no free admins or governing capacity left
     * Revoking this autonomy will not cause unrest (once per market)
-* Blockades will end if no markets of the target faction remain in system; capturing a blockaded market will remove the blockade condition
-* Autonomous colonies:
-    * Default income mult 0.2 -> 0.25
-    * Fix temporary control menu breaking in certain cases with multiple pages
+* Autonomous colony default income mult 0.2 -> 0.25
 * Factions don't send suppression fleets if allied with the rebels' sponsor faction
     * Player faction (and governed colonies) also don't send any suppression fleets
 * Player's autonomous and governed colonies can get Luddic Majority on upsize
@@ -62,6 +60,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix memory leak with custom start fleet
 * Remnant dead drop complication fleets are low rep impact, like vanilla
 * Some operative actions will auto-abort if target faction is now an ally (unless action is by player)
+* Autonomous colonies: Fix temporary control menu breaking in certain cases with multiple pages
 * Remove EMP that doesn't actually work from Silverlight's Alicorn
 
 ### Misc. ###
