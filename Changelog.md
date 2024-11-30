@@ -45,7 +45,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Invasion point counter in diplomacy profile and strategic AI page has a breakdown tooltip
 
 ### Bugfixes ###
-* Fix for AI core drops being reduced by Automated Ships skill, by Lukas04
+* Fix for AI core drops being reduced by Automated Ships skill (vanilla bug), by Lukas04
 * Abyss gate in RAT shouldn't mess with player special task group behavior anymore
 * Fix sat bomb events not taking place if invasions are disabled
 * Fix a potential crash with IndEvo ambassadors
