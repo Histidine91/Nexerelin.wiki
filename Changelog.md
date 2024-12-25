@@ -1,6 +1,16 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.3b (2024-12-25) ##
+* Random sector new game setup fixes
+    * Make sure gate memflags and transverse jump + neutrino detector are added properly
+    * Don't apply quest skip memory keys to random sector if inappropriate
+* Fix + log recent crashes from operative actions on null market
+* Fix AI admin handling on market transfer or granting autonomy
+* Fix `invasionOnlyRetake` factions sometimes never launching raids
+* Display refund amount if a player fleet request is cancelled
+* Final Remnant mission: Un-disrupt Gilead station if needed for final battle
+
 ## v0.11.3 "Planet Tales" (2024-11-30) ##
 ### Changes from beta 0.11.2x ###
 * Blockades will end if no markets of the target faction remain in system; capturing a blockaded market will remove the blockade condition
