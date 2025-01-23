@@ -1,6 +1,15 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.3c (2025-01-24) ##
+* Fix skip story memory keys and person unhides applying even when that quest not skipped
+* Fix crash with Silverlight obtained from Remnant quest skip
+* Fix player sometimes starting with colony on free start
+    * This was caused by having non-core starting worlds enabled in random sector
+* Fix alpha core on Ground Defenses/Heavy Batteries reducing garrison size instead of increasing it
+* Fix unrestricted min/max values for NPC buy ship price mult setting
+* Non-invadable markets show a greyed-out option instead of no option
+
 ## v0.11.3b (2024-12-25) ##
 * Random sector new game setup fixes
     * Make sure gate memflags and transverse jump + neutrino detector are added properly
