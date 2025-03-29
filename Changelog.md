@@ -1,6 +1,28 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.3x (2025-03-29) ##
+* Compatibility with Starsector 0.98
+* Add operative counterinsurgency action
+* Player can request blockade fleets
+* Add hyperspace topography "quest skip"
+* Rebellion events will have smugglers running arms to the rebels (reverse suppression fleet, basically)
+* Add a "contain aggression" strategic AI concern
+* Factions avoid negative diplomatic events if war weariness is too high and strategic AI is off
+* Update deep hyperspace clearing on sector generation to match vanilla (halved radius)
+* Open market will buy automated ships if AI cores are legal in faction; military market will always buy
+* Location of respawn event bases no longer hidden
+* Add two achievements
+* Add a standardised system for printing faction descriptions in new game dialog
+* Add a toggle for NPC colony growth 
+* Fix ground battle crash when market has no industries and no Population & Infrastructure 
+    * Will still crash if there is not at least one industry-like present
+* Fix Arroyo comms check for final Remnant mission
+* Try to fix neutral fleets sometimes joining battles when they shouldn't
+* Fix an unidentified mod conflict that would make invasions unavailable
+* Fix raid fallback for invasionOnlyRetake factions for real
+* Hegemony inspector custom bounty can't spawn around hidden markets
+
 ## v0.11.3c (2025-01-26) ##
 * Fix skip story memory keys and person unhides applying even when that quest not skipped
 * Fix crash with Silverlight obtained from Remnant quest skip
