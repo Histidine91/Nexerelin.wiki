@@ -1,6 +1,13 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.11.3y (2025-03-31) ##
+* Fix Threat not spawning
+* Fix rare crash and incorrect text in rebellion intel
+* Temporary fix for right-click on shroud special item crash
+* Lost scientist mission still works if pirate base failed to spawn
+* Tweaks to starting background descs and handling of codex entries
+
 ## v0.11.3x (2025-03-29) ##
 * Compatibility with Starsector 0.98
 * Add operative counterinsurgency action
