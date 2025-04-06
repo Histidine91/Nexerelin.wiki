@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.12.0 (2025-04-06) ##
+## v0.12.0 "Abyssal Gaze" (2025-04-06) ##
 * Add False Idols to story skip system
     * Includes fix for the quest not being accessible if using Knight Errant skip
 * Remnant final mission fixes
