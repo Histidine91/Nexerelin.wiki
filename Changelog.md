@@ -1,6 +1,22 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.12.0 (2025-04-06) ##
+* Add False Idols to story skip system
+    * Includes fix for the quest not being accessible if using Knight Errant skip
+* Remnant final mission fixes
+    * Fix Silverlight's shards randomly flying over stuff when they shouldn't (it was kinda cool looking but not intended behavior)
+    * Loosen some distance checks to reduce potential cases of mission failing to generate
+    * Fix a couple of dialog bugs
+    * Silverlight now codex-unlockable
+* Fix an exploit with selling to, raiding and then conquering a market
+* Fix fleet events during rebellion getting stuck
+* Fix multiple operatives on internal security mode doing the same action
+* Fix ceasefire offer's intel tag
+* Fix non-fatal NPE when talking to Hannan about potential League membership
+* Fix how conquest mission creator filters out zero-reward missions
+* Number of blueprints available at Prism blueprint trader now configurable in settings.json
+
 ## v0.11.3y (2025-03-31) ##
 * Fix Threat not spawning
 * Fix rare crash and incorrect text in rebellion intel
