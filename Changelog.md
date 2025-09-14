@@ -1,6 +1,77 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.12.1 (unreleased) ##
+Thanks to b277a, roflsian, and JamesTripleQ for their pull requests in this update
+
+### Gameplay ###
+* Alliances will stop League, Diktat and Church colony crises
+* Expanded options for random colonies at game start
+    * Can have up to 250 colonies
+    * Can set maximum size of these colonies (uniform distribution)
+* Add a Derelict Empire V2 scenario
+    * Random colonies outside the core worlds belong to Derelicts
+    * Compatible with non-random sector
+* Faction strategic AI can request that player return a claimed market
+* Factions that would not normally sat bomb can do so if two sat bombings have occurred in the Sector 
+    * This only detects sat bombing by player or through Nex NPC faction events 
+    * Previously: factions would be allowed to sat bomb player specifically if player had ever sat bombed
+* Add config option to disable rebellion smugglers on player markets
+* NPC buy ship offer will no longer give 1 SP per S-mod by default; instead it gives the same bonus XP as scuttling the ship, with 100% BXP converted to 1 SP 
+    * Can be changed in ingame settings
+* On faction elimination, the faction ceasefires with relevant enemies 
+    * Does not apply to player faction
+* Galatia and Magec gates pre-scanned when skipping At The Gates
+* Random diplomacy events will try not to break ceasefires (but can still end wars)
+* Add a slider for starting operatives on new game
+* Player can request suppression fleets in rebellion intel
+    * Only for player, commissioning faction or allied markets
+* Outposts can't be built in random abyss systems (Limbo will still work)
+* Unrest added from ground battles capped at 15
+
+### UI ###
+* Incoming invasion/sat bomb intel has a button to quick-request a defense fleet
+* Special task groups can be ordered to revive their dead ships or disband entirely at a specific location
+* Can transfer command pre-battle to the flagship player had at start if encounter, even if it's automated
+* Conquest missions can take player-governed planets
+* Setting for colony expeditions only after Galatia are now in LunaLib menu
+* Faction directory can accommodate more entries per page
+* Introduction to Nexerelin will be skipped for recurring players
+* Remove occasional redundant pages in paginated dialogs
+* Relief and colony fleet requests can have their strengths customized if so desired
+
+### Bugfixes ###
+* Fix NPC factions being able to force-pull player into their alliance when alliance offers are disabled
+* Fix Remnant raids not occurring
+* Fix Silverlight (R) not having its tags
+* Fix crash on loading a new game save with Scythe of Orion skip
+* Fix Remnant and Hyperspace Topography quest skips not working in non-random sector
+* Fix False Idols skip not removing story protection properly
+* Fix blockades potentially sticking in strategic AI forever
+* Fix fleets affected by the Follow Me ability not joining ongoing battle
+* Fix respawn fleets being capped by faction production
+* File Drawer Problem: Fix pirate base not spawning if game was reloaded after accepting mission
+* Fix ReloadNexConfig command not reloading Luna settings
+* Fix a temporary memory leak on new game
+* Fix devmode fast start crash
+* Fix LeaveAlliance command needing exact ID match
+* Fixes for strategic AI's war weariness concern
+* Rebellions can occur on independent markets and not on Derelict Empire markets
+* Try to fix infinite loop in Usurpers dialog when faction max relations with Diktat are too low
+
+### Misc ###
+* Default settings: strategic AI on, NPC sat bombing off
+* Add quest skip option for Abyssal Space Oddity
+* Add Remnant mission achievements
+* Add sector defender mode to settings.json
+    * When enabled, invasions can only be launched by or against hostile-to-all factions
+
+### Modding ###
+* Strategic AI can be enabled or disabled for specific factions with `useStrategicAI` in config (will do nothing if player has strategic AI disabled)
+* `reportPlayerOpenedMarket` and `reportPlayerAbandonedColony` are called following outpost build/dismantle respectively
+* Deprecate Ideological faction alignment
+* Punitive expedition setting moved to fleets tab; false by default
+
 ## v0.12.0c (2025-05-01) ##
 * Improve checks for whether NPC fleets are close enough to deploy/support ground battle units
 * Joining Persean League leaves player's existing alliance, if any
