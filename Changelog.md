@@ -6,6 +6,7 @@ Thanks to b277a, roflsian, and JamesTripleQ for their pull requests in this upda
 
 ### Gameplay ###
 * Alliances will stop League, Diktat and Church colony crises
+    * Sindrian Fuel crisis may still happen with PAGSM, pending investigation
 * Expanded options for random colonies at game start
     * Can have up to 250 colonies
     * Can set maximum size of these colonies (uniform distribution)
