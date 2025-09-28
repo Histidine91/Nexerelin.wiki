@@ -1,8 +1,14 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.12.1 (unreleased) ##
-Thanks to b277a, roflsian, and JamesTripleQ for their pull requests in this update
+## v0.12.1 "Fires on the Frontier" (2025-09-28) ##
+Thanks to b277a, roflsian, JamesTripleQ and Lukas04 for their pull requests in this update.
+
+### Changes from beta 0.12.0x ###
+* Derelict Empire V2 planets are larger and better-defended, developed and supplied
+* DE V2 works correctly in random sector (identical to V1)
+* Random sector: fix bonus AI cores applying to random structures instead of the ones they were supposed to
+* Fix battle background wormholes appearing in codex
 
 ### Gameplay ###
 * Alliances will stop League, Diktat and Church colony crises
