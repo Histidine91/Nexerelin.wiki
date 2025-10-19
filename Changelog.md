@@ -1,6 +1,16 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.12.1b (2025-10-19) ##
+* Rework the own faction setup dialog into a 'care package' that also appears in free start
+* Fix rebellion's suppression fleet request only allowing allied markets as origin
+    * Also now works from commissioning faction (and not from outposts)
+* Fix new game crash when not running LunaLib
+* Fix Remnant quest skip crashing in random sector
+* Fix Abyssal Space Oddity quest skip not giving Threat detection
+* Fix strategic AI build heavy industry action not checking for market's industry capacity
+* Ideological alignment actually deprecated now
+
 ## v0.12.1 "Fires on the Frontier" (2025-09-28) ##
 Thanks to b277a, roflsian, JamesTripleQ and Lukas04 for their pull requests in this update.
 
