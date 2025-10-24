@@ -6,7 +6,7 @@ Strategy AI tries to make factions take actions (in particular warfare, diplomac
 Strategy-related details can be seen on the faction intels in the Strat. AI tab, or the intel of the specific action if applicable.
 
 Old-ass dev screenshot:
-![](https://media.discordapp.net/attachments/1088848647585800322/1088849439029989376/strategyai.jpg?ex=65d8bc10&is=65c64710&hm=3be990390d5eeba4e6d21923404aa40839934207caac7509bceb138b5caba306)
+![](https://i.imgur.com/JatTLxC.jpeg)
 
 Mods can define their own concerns and actions in `data/config/exerelin/strategicAIconfig.json`.
 
