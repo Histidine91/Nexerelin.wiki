@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.12.1c (unreleased) ##
+## v0.12.1c (2026-01-31) ##
 ### Gameplay ###
 * Add 'procure equipment' operative action
 * Illegal goods can be targeted for Destroy Commodity Stocks action
@@ -16,6 +16,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Two alliances can't merge if they both have permanent members
 * Don't allow building outposts in deep space locations
 * NPC mining fleets are smaller in general
+* Fresh NPC colonies build defenses as intended
 
 ### UI ###
 * New game settings are saved between application runs
@@ -24,12 +25,13 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
 ### Fixes ###
 * Strategic AI fixes
-	* Greatly reduce memory usage for saving
-	* Commisioning faction won't cede player-governed colonies to third parties
-	* Fix errors in computing/predicting output of industries
-	* Fix AI using covert actions when prohibited by the faction config
-	* Build industry action auto-fails if not started in 120 days
+    * Greatly reduce memory usage for saving
+    * Commissioning faction won't cede player-governed colonies to third parties
+    * Fix errors in computing/predicting output of industries
+    * Fix AI using covert actions when prohibited by the faction config
+    * Build industry action auto-fails if not started in 120 days
 * Fix crash if something tries to create an alliance in code with deprecated alignment
+* Fix crash from Fragments mission picking system with no jump points
 * Fix alliances being confused about the direction of merger
 * Faction directory: safety for out-of-bounds market size
 * Disabling care package restores old free starting blueprint
@@ -39,6 +41,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix colony expedition requests being able to circumvent AotD pre-collapse defenders or commission colony limits
 * Add config settings for Remnant raid size and whether factions create new colonies outside core worlds
 * Fix crashes if another mod removes Alpha Site or the Nameless Rock
+* Mission "Salvation" no longer gives TASC planetkiller if that mod is enabled (since item no longer exists)
 
 ## v0.12.1b (2025-10-19) ##
 * Rework the own faction setup dialog into a 'care package' that also appears in free start
