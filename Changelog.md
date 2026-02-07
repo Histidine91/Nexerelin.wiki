@@ -1,6 +1,12 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.12.1d (2026-02-07) ##
+* Fix AotD-related crashes in sector generation
+    * As a side effect, NPC factions will not build the advanced fuel industry
+* Fix duplicated system count slider in random sector
+* Fleet request maximum size specified in settings.json (default 2000, was 1500)
+
 ## v0.12.1c (2026-01-31) ##
 ### Gameplay ###
 * Add 'procure equipment' operative action
