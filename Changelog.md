@@ -1,7 +1,9 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.12.1x (beta 2026-07-04) ##
+## v0.12.2 "Arsenal of Managed Democracy" (2026-07-19) ##
+(changes since beta 0.12.1x are prefixed accordingly)
+
 ### Gameplay ###
 * Broadly replace invasion point system with a new 'fleet pool' (and 'ground pool') system
     * Fleet pool is spent on largely the same things as before, a few more Nex things that create fleets, and vanilla patrols
@@ -9,11 +11,12 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Fleet pool accumulation isn't penalized from being at peace or having multiple ongoing events in the sector
     * Invasion settings in files or the mod settings menu should generally still work as expected
     * Invasion grace period default 90 -> 180 to account for differences in when points start accumulating
+* [post-beta] Add a setting for global invasion/raid cooldowns
 * Autoresolved combat for faraway invasions/raids will damage participants
 * Strategic AI enhancements
     * Try to increase accessibility if needed for exports, and transfer fleet points to other factions if they're fighting people we don't like
     * When cancelling a build action, don't abort any actually ongoing constructions
-    * 'Make peace' action increases in priority based on current war weariness
+	* 'Make peace' action increases in priority based on current war weariness
 * Add Siege Bombardment Mode fleet ability
     * While active, the nearest ground battle where player is an attacker will not end even if no attacker ground units remain
     * Uses Fire Support ability every time it comes off cooldown
@@ -26,12 +29,16 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Override vanilla's ship quality manager
     * Now always uses highest quality available regardless of output
 * NPC offensive fleet actions can lower relations between the involved factions
+* [post-beta] Automated ships can be stored if the market faction does not ban AI cores
 * Add a certain major event for colonies (currently cosmetic, will be used with future diplomacy features)
 
 ### UI ###
+* Resort and reword the fleet-related (and other) settings in mod settings menu
 * Add parameter autocompletes for most console commands
 * Breakdown of modifiers to maximum faction relations can be seen in a few places
 * `keepSModsForRecoveredShips` setting now accessible in LunaLib ingame menu
+* [post-beta] Text formatting for operative procure equipment action
+* [post-beta] (maybe) Fix displayed reason when blockade aborted
 
 ### Fixes ###
 * Fix some bugs when custom starts inappropriately remember last selected background
@@ -42,6 +49,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Fix war weariness not incrementing from failed invasions/raids/etc. as intended
 * Fix fleet requests being able to circumvent markets going to commissioner (now can/have to use Andrada option)
 * Showdown mission handles sequence break if player skips spawning the straggler
+* [post-beta] Fix Showdown being able to target IndEvo artillery stations for real
 * Ensure transponder is not required to dock at player-ruled markets, including outposts
 * Add further safety to player special task group recovery cost
 * Fix some vanilla dialog text for explored ruins on gas giants potentially not being used
@@ -56,6 +64,8 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Add an alliance event listener
 * Add a scroller to create ground unit buttons
 * Add some support for ground units having an equipment commodity but no personnel commodity
+* [post-beta] Add noRandomStartLocation faction config tag
+* [post-beta] Fix alliance invalid factions list not being `public`
 
 ### Misc ###
 * Remove some unwanted logging messages
