@@ -16,7 +16,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 * Strategic AI enhancements
     * Try to increase accessibility if needed for exports, and transfer fleet points to other factions if they're fighting people we don't like
     * When cancelling a build action, don't abort any actually ongoing constructions
-	* 'Make peace' action increases in priority based on current war weariness
+    * 'Make peace' action increases in priority based on current war weariness
 * Add Siege Bombardment Mode fleet ability
     * While active, the nearest ground battle where player is an attacker will not end even if no attacker ground units remain
     * Uses Fire Support ability every time it comes off cooldown
