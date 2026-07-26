@@ -1,7 +1,7 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
-## v0.12.2b "Arsenal of Managed Democracy" (2026-07-26) ##
+## v0.12.2b (2026-07-26) ##
 * Fleet pools start at 100 points
 * Operative action fixes
     * Properly handle combination of event filter level and intel queue settings (this also applies to diplomacy intel)
@@ -9,7 +9,7 @@ _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
     * Fix action time penalty for having excess operatives also applying to NPC factions
 * Fix gaining extra skill point at start under certain conditions
 * Fix recognition event crash if reaching market size >8
-* Modding: VassalManager.vassalize returns the alliance it creates
+* Modding: `VassalManager.vassalize` returns the alliance it creates
 
 ## v0.12.2 "Arsenal of Managed Democracy" (2026-07-19) ##
 (changes since beta 0.12.1x are prefixed accordingly)
