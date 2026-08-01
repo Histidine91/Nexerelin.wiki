@@ -1,6 +1,11 @@
 _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes before version 0.9, see [[Pre-0.9 Changelog]]_
 
+## v0.12.2c (2026-08-01) ##
+* Fix post-fleet-event relationship losses being 100 times larger than intended and applying to counter-invasions
+    * This latter issue resulted in factions becoming hostile to themselves
+* Fix ground battle AI not finding fire support targets
+
 ## v0.12.2b (2026-07-26) ##
 * Fleet pools start at 100 points
 * Operative action fixes
