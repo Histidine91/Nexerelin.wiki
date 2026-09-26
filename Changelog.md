@@ -2,11 +2,12 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes up to version 0.9, see [[Changelog to 0.9]]_<br/>
 _For changes up to version 0.10, see [[Changelog to 0.10]]_
 
-## v0.12.2d (unreleased) ##
+## v0.12.2d (2026-09-26) ##
 * Remove starting Waystations from the Luddic Path planets (they help accessibility in general but also enable shortages of commodities they shouldn't care about)
 * Salvation: Change final stage if player gets caught with Shroud hullmods; fix autoresolve strength modifiers not working; tweaks
 * Add an auto-mine ability
 * Derelict Empire now hostile to player at start (previously inhospitable); gets clearer faction names
+* Player faction's diplomacy traits can be set in its diplomacy profile
 * Add a bullet point to offensive fleet intels for rep change (if any)
 * Add some new settings in LunaLib
     * Fleet event filter
@@ -19,7 +20,7 @@ _For changes up to version 0.10, see [[Changelog to 0.10]]_
 * Modding changes
     * Add Domain Claimant, Domain Loyalist and Domain Rebel diplomacy traits
     * Fix owning-faction market condition only applying to colonies that didn't exist at start
-    * Fix InvasionIntel child classes not obeying abortIfNonHostile
+    * Fix `InvasionIntel` child classes not obeying `abortIfNonHostile`
 
 ## v0.12.2c (2026-08-01) ##
 * Fix post-fleet-event relationship losses being 100 times larger than intended and applying to counter-invasions
