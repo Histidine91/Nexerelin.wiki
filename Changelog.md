@@ -19,6 +19,7 @@ _For changes up to version 0.10, see [[Changelog to 0.10]]_
 * Dismantling an outpost returns ships in storage to player fleet
 * Diplomacy trait randomization doesn't touch player
 * Ensure an admin is generated on comm board when a colony expedition event completes
+* New portrait for the Remnant quest knight, by Quacken
 * Fix crash when an alliance containing a vassal dissolves
 * Fix Nex abilities not being added when adding to existing save
 * Fix trait picker window's too-large minimum height
