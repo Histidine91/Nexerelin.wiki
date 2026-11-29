@@ -2,6 +2,25 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes up to version 0.9, see [[Changelog to 0.9]]_<br/>
 _For changes up to version 0.10, see [[Changelog to 0.10]]_
 
+## v0.12.3b (2026-11-29) ##
+* Custom start fleet correctly priced in Survival mode
+* Survival: Outposts cost twice as much and cannot be built in claimed systems
+* Add blueprint trader custom orders (pick the BP you want for a greatly increased cost and an SP requirement)
+* Industry refund on shutdown 40% -> 50%
+    * Probably makes sacking overpowered in normal mode, but should be better balanced for survival (and more convenient for normal building)
+* Care package setting now defaults to Restricted; no longer forced in tutorial
+* More accurate estimate of orphans made (about half as much)
+* Add a setting for factions to only colonize systems they claim
+* Actually tighten eligibility for war sim autoresolve
+* Tutorial start no longer skips pre-game time pass (matching vanilla)
+* Fix SWP IBB recovery handling
+* Fix auto-mine improperly creating intel items
+* Fix great fleet event NPE when used post-recognition
+* Fix custom starts having the customized start fleets of a previously selected faction
+* Fix spacer start being able to go back to the starting resources menu, which it shouldn't have
+* Workaround for tutorial hints persisting into the next save
+* Fix some minor UI issues
+
 ## v0.12.3 "War Drags On" (2026-11-22) ##
 * Compatibility with Starsector 0.98.5a
     * Various things adjusted in Survival mode
