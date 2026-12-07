@@ -2,6 +2,29 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes up to version 0.9, see [[Changelog to 0.9]]_<br/>
 _For changes up to version 0.10, see [[Changelog to 0.10]]_
 
+## v0.12.3c (2026-12-07) ##
+* Survival mode polish
+    * Add introductory text blurb during new game creation
+    * New game options for survival mode are saved separately
+    * Add separate tariff sliders
+    * Fleet/ground pool gets 0.8x mult in survival mode (ludonarrative dissonance mitigation)
+    * Add an option for chance that recovered enemy ships lose all S-mods (default zero)
+    * Milestones give 1 SP less (will usually be zero)
+    * Sum insured from ship insurance halved
+* Add survival starting fleet type (shared between factions; mod factions can implement their own options; does not require Survival mode)
+* Add 'legacy start' mode (pick one of the starting options from vanilla or mods)
+* Insurance pays for DGP cost of D-mods instead of a fraction of ship value
+* Gain rep with targeted faction when fighting offensive fleets
+* Cabal marked as a no-relationship-sync faction
+    * Tri-Tachyon start will still give some increased starting relationship with Cabal
+* Add a Seven Sons quest skip option, with some 'generic' outcomes
+* Fix ground unit drag and drop issues including a crash
+* Add a safety for missing NPC industry upgrades
+* A certain event in Remnant final mission uses vanilla animation
+* Update some captured planet descriptions and remove some old ones (by Tired Guy)
+* Minor fixes and adjustments for new Diktat quests
+* Version checker toggle now available in LunaSettings
+
 ## v0.12.3b (2026-11-29) ##
 * Custom start fleet correctly priced in Survival mode
 * Survival: Outposts cost twice as much and cannot be built in claimed systems
