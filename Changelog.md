@@ -2,6 +2,17 @@ _For changes before version 0.8, see [[Pre-0.8 Changelog]]_<br/>
 _For changes up to version 0.9, see [[Changelog to 0.9]]_<br/>
 _For changes up to version 0.10, see [[Changelog to 0.10]]_
 
+## v0.12.3d (2026-12-13) ##
+* Add separate buy ship price mult for survival mode (default 1.25; normal mode default is 1.6)
+* Survival start fleet panel gets headers, easier mod support
+* Procure equipment delivery time 7 -> 3 days
+* Fix player fleet having independent faction after selecting certain survival start fleets 
+    * This made dead drop and spysat missions impossible to complete
+* Fix ship/equipment delivery repeating indefinitely if made while intel is queued
+* Fix survival mode tariff config values not being read
+* Fix the updated captured planet descriptions not being applied and a post-incident Gilead description being lost
+* Fix previously set starting officer/operative count persisting into a new spacer start
+
 ## v0.12.3c (2026-12-07) ##
 * Survival mode polish
     * Add introductory text blurb during new game creation
